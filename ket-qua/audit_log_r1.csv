@@ -24,3 +24,103 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L4,s05f19,157,Car,Quang,Nam,2,E8,nhe,co,PL,[R-4N-01] Cam08 và cam09 thấy dải cây che rõ nửa dưới xe trắng. Bật occluded.
 1,L4,s05f19,166,Car,Quang,Nam,2,E6,chinh,co,PL,[R-4N-02] Cam01 và cam07 chiếu hộp vào hàng rào và thân cây. Hộp chứa 12 điểm và không bao chiếc xe trắng ở bên cạnh. Xóa hộp.
 1,L4,s05f19,,Car,Quang,Nam,2,E5,chinh,co,T,"[R-4N-07] Cam01 và cam07 thấy xe trắng khoảng 32,9 m. Hộp r0 ID 163 khớp xe và có 113 điểm, bị bỏ khỏi bản T. Đã phục hồi hộp và bật occluded do hàng cây che phía dưới. ID hộp sau K1 163."
+1,L3,s01f03,,Bus,Thuy,Nam,3,E5,chinh,co,K1,[R-4N-07] Cam08 và cam09 và cụm 358 điểm LiDAR xác nhận vật tại khoảng 38.4 m. Khôi phục hộp T ID 3594 bị mất ở K1.
+1,L3,s01f03,,Pedestrian,Thuy,Nam,3,E5,nang,co,K1,[R-4N-07] Cam08 và cam09 và cụm 68 điểm LiDAR xác nhận vật tại khoảng 19.2 m. Khôi phục hộp T ID 3591 bị mất ở K1.
+1,L3,s01f03,,Pedestrian,Thuy,Nam,3,E5,nang,co,K1,[R-4N-07] Cam08 và cam09 và cụm 85 điểm LiDAR xác nhận vật tại khoảng 19.7 m. Khôi phục hộp T ID 3592 bị mất ở K1.
+1,L3,s01f03,3430,Car,Thuy,Nam,3,E7,chinh,khong,PL,"[R-4N-06] Cam05 chiếu hộp vào sedan ở tiền cảnh, trong khi tâm hộp xa khoảng 35,7 m. Cần xác nhận cụm điểm có phải xe khác bị che."
+1,L3,s01f03,3433,Car,Thuy,Nam,3,E1,nang,co,K1,"[R-4N-03] Cam05 và cam09 thấy đầu xe sedan xanh. Bản K1 lệch 178,5° so với hướng khớp ảnh. Khôi phục tâm, kích thước và yaw 4,689 rad từ T."
+1,L3,s01f03,3438,Car,Thuy,Nam,3,E8,nhe,co,K1,[R-4N-01] Cam06 cho thấy sedan trắng bị xe xanh và trụ che một phần. Khôi phục occluded=1 từ T.
+1,L3,s01f03,3440,Truck,Thuy,Nam,3,E1,nang,co,K1,"[R-4N-03] Cam06 thấy đầu cabin. Hướng K1 lệch gần 180°. Khôi phục yaw 1,531 rad từ T."
+1,L3,s01f03,3440,Truck,Thuy,Nam,3,E3,chinh,co,K1,"[R-4N-06] Cam01 và cam06 thấy cabin cao và thùng xe tải. Khôi phục hộp T 6,15 × 2,18 × 3,06 m, đáy −1,96 m theo mặt đường trong LiDAR."
+1,L3,s01f03,3440,Truck,Thuy,Nam,3,E7,chinh,co,K1,"[R-4N-06] Tâm ngang của hộp K1 lệch 0,824 m so với hộp T bao thân và cabin trong Cam06. Khôi phục tâm T."
+1,L3,s01f03,3443,Car,Thuy,Nam,3,E6,chinh,co,K1,[R-4N-02] Cam07 chiếu hộp vào bụi cây hoặc bồn cây ven đường. Đã xóa hộp. K1 đưa hộp r0 trở lại.
+1,L3,s01f03,3444,Car,Thuy,Nam,3,E3,chinh,khong,PL,"[R-4N-06] Cam05 thấy xe con trắng tách biệt khoảng 49 m và còn 57 điểm trong hộp. Giữ hộp có vật, chuyển kiểm tra kích thước vì chỉ thấy một phần xe."
+1,L3,s01f03,3446,Cyclist,Thuy,Nam,3,E6,chinh,co,K1,[R-4N-02] Cam07 hoặc cam01 thấy cây và vùng cỏ. Hộp bám vào nền hoặc thân cây. Đã xóa hộp. K1 đưa hộp r0 trở lại.
+1,L3,s01f03,3447,Car,Thuy,Nam,3,E6,chinh,co,K1,"[R-4N-02] Cam08 thấy vạch sang đường và người hoặc xe hai bánh trong vùng chiếu, không thấy ô tô tương ứng với cụm điểm của hộp. Đã xóa hộp. K1 đưa hộp r0 trở lại."
+1,L3,s01f03,3449,Car,Thuy,Nam,3,E6,chinh,co,K1,"[R-4N-02] Hộp bao vùng xe gắn cảm biến ngay sát gốc LiDAR, chiếu vào nắp ca-pô ở camera trước hoặc sau. Đã xóa hộp. K1 đưa hộp r0 trở lại."
+1,L3,s01f03,3450,Car,Thuy,Nam,3,E7,chinh,khong,PL,"[R-4N-06] Cam09 thấy xe gần vùng chiếu nhưng chỉ có 6 điểm trong hộp ở khoảng 29,9 m. LOW_VISIBILITY, cần tách xe trước và xe sau theo chiều sâu."
+1,L3,s01f03,3451,Car,Thuy,Nam,3,E6,chinh,co,K1,[R-4N-02] Cam07 chiếu hộp vào bụi cây hoặc bồn cây ven đường. Đã xóa hộp. K1 đưa hộp r0 trở lại.
+1,L3,s01f03,3452,Car,Thuy,Nam,3,E6,chinh,co,K1,"[R-4N-02] Cam08 thấy vạch sang đường và người hoặc xe hai bánh trong vùng chiếu, không thấy ô tô tương ứng với cụm điểm của hộp. Đã xóa hộp. K1 đưa hộp r0 trở lại."
+1,L3,s01f03,3453,Cyclist,Thuy,Nam,3,E6,chinh,co,K1,[R-4N-02] Cam07 và cam08 cho thấy cột đèn trong vùng chiếu. Đã xóa hộp. K1 đưa hộp r0 trở lại.
+1,L3,s01f03,3454,Car,Thuy,Nam,3,E6,chinh,co,K1,[R-4N-02] Cam07 chiếu hộp vào bụi cây hoặc bồn cây ven đường. Đã xóa hộp. K1 đưa hộp r0 trở lại.
+1,L3,s01f03,3455,Car,Thuy,Nam,3,E6,chinh,co,K1,[R-4N-02] Cam07 chiếu hộp vào bụi cây hoặc bồn cây ven đường. Đã xóa hộp. K1 đưa hộp r0 trở lại.
+1,L3,s01f03,3456,Pedestrian,Thuy,Nam,3,E6,chinh,co,K1,[R-4N-02] Cam07 hoặc cam01 thấy cây và vùng cỏ. Hộp bám vào nền hoặc thân cây. Đã xóa hộp. K1 đưa hộp r0 trở lại.
+1,L3,s01f03,3457,Cyclist,Thuy,Nam,3,E6,chinh,co,K1,[R-4N-02] Cam07 hoặc cam01 thấy cây và vùng cỏ. Hộp bám vào nền hoặc thân cây. Đã xóa hộp. K1 đưa hộp r0 trở lại.
+1,L3,s01f19,,Bus,Thuy,Nam,3,E5,nang,co,K1,[R-4N-07] Cam01 và cam03 và cụm 1451 điểm LiDAR xác nhận vật tại khoảng 23.4 m. Khôi phục hộp T ID 3593 bị mất ở K1.
+1,L3,s01f19,3462,Car,Thuy,Nam,3,E6,chinh,khong,PL,"[R-4N-02] Cam05 thấy bụi che vùng chiếu, đồng thời có phần xe phía sau. LOW_VISIBILITY, chưa tách được cụm theo chiều sâu."
+1,L3,s01f19,3464,Car,Thuy,Nam,3,E3,chinh,khong,PL,"[R-4N-06] Cam09 thấy xe sáng màu ở khoảng 49,3 m và hộp có 62 điểm. Giữ xe, cần xác nhận đủ hai đầu hộp."
+1,L3,s01f19,3465,Car,Thuy,Nam,3,E7,chinh,khong,PL,"[R-4N-06] Cam09 thấy xe trong vùng chiếu ở khoảng 41,2 m, có 25 điểm trong hộp. Cần xác nhận tâm theo cụm xe ở sau."
+1,L3,s01f19,3466,Pedestrian,Thuy,Nam,3,E1,chinh,khong,K1,"[R-4N-03] K1 đổi yaw 56,1° khi trở về r0. Tạm khôi phục yaw của T. Cam07 chỉ thấy người bị cây và bụi che, cần phân xử hướng mặt."
+1,L3,s01f19,3467,Car,Thuy,Nam,3,E6,chinh,khong,PL,"[R-4N-02] Cam01 cho thấy vùng chiếu sát đuôi xe buýt và vật bên trái bị che. LOW_VISIBILITY, cần xác định vật riêng bằng LiDAR."
+1,L3,s01f19,3468,Car,Thuy,Nam,3,E6,chinh,co,K1,[R-4N-02] Cam05 hoặc cam06 thấy cành và thân cây trong vùng chiếu. Đã xóa hộp. K1 đưa hộp r0 trở lại.
+1,L3,s01f19,3469,Car,Thuy,Nam,3,E6,chinh,co,K1,[R-4N-02] Cam09 thấy dải cây. Hộp chỉ chứa 4 điểm. Đã xóa hộp. K1 đưa hộp r0 trở lại.
+1,L3,s01f19,3470,Car,Thuy,Nam,3,E6,chinh,co,K1,[R-4N-02] Cam01 và cam03 chiếu hộp lên góc đuôi xe buýt đã được khôi phục và cây phía sau. Không thấy ô tô riêng tại vị trí hộp. Đã xóa hộp. K1 đưa hộp r0 trở lại.
+1,L3,s01f19,3471,Cyclist,Thuy,Nam,3,E6,chinh,co,K1,"[R-4N-02] Cam07 hoặc cam08 cho thấy hộp bám thân cây, cột hoặc hàng bụi cây. Không có người đang đi xe trong thể tích hộp. Đã xóa hộp. K1 đưa hộp r0 trở lại."
+1,L3,s01f19,3472,Car,Thuy,Nam,3,E6,chinh,co,K1,"[R-4N-02] Hộp bao vùng xe gắn cảm biến ngay sát gốc LiDAR, chiếu vào nắp ca-pô ở camera trước hoặc sau. Đã xóa hộp. K1 đưa hộp r0 trở lại."
+1,L3,s01f19,3473,Cyclist,Thuy,Nam,3,E6,chinh,co,K1,[R-4N-02] Cam05 hoặc cam06 thấy cành và thân cây trong vùng chiếu. Đã xóa hộp. K1 đưa hộp r0 trở lại.
+1,L3,s01f19,3474,Cyclist,Thuy,Nam,3,E6,chinh,co,K1,"[R-4N-02] Cam07 hoặc cam08 cho thấy hộp bám thân cây, cột hoặc hàng bụi cây. Không có người đang đi xe trong thể tích hộp. Đã xóa hộp. K1 đưa hộp r0 trở lại."
+1,L3,s01f19,3475,Cyclist,Thuy,Nam,3,E6,chinh,co,K1,"[R-4N-02] Cam07 hoặc cam08 cho thấy hộp bám thân cây, cột hoặc hàng bụi cây. Không có người đang đi xe trong thể tích hộp. Đã xóa hộp. K1 đưa hộp r0 trở lại."
+1,L3,s01f19,3476,Cyclist,Thuy,Nam,3,E6,chinh,co,K1,[R-4N-02] Cam05 hoặc cam06 thấy cành và thân cây trong vùng chiếu. Đã xóa hộp. K1 đưa hộp r0 trở lại.
+1,L3,s01f19,3477,Car,Thuy,Nam,3,E6,chinh,co,K1,"[R-4N-02] Cam01, cam07 hoặc cam08 cho thấy hộp nằm trên bụi cây hoặc dải phân cách. Đã xóa hộp. K1 đưa hộp r0 trở lại."
+1,L3,s01f19,3478,Car,Thuy,Nam,3,E6,chinh,co,K1,"[R-4N-02] Cam01 thấy bụi cây và vùng chiếu cạnh Pedestrian 3466, không có ô tô. Đã xóa hộp. K1 đưa hộp r0 trở lại."
+1,L3,s01f19,3479,Cyclist,Thuy,Nam,3,E6,chinh,co,K1,"[R-4N-02] Cam07 hoặc cam08 cho thấy hộp bám thân cây, cột hoặc hàng bụi cây. Không có người đang đi xe trong thể tích hộp. Đã xóa hộp. K1 đưa hộp r0 trở lại."
+1,L3,s01f19,3480,Pedestrian,Thuy,Nam,3,E6,chinh,co,K1,[R-4N-02] Cam09 và cam08 chỉ thấy lề đường và hàng cây tại vị trí chiếu. Đã xóa hộp. K1 đưa hộp r0 trở lại.
+1,L3,s01f19,3481,Cyclist,Thuy,Nam,3,E6,chinh,co,K1,"[R-4N-02] Cam07 hoặc cam08 cho thấy hộp bám thân cây, cột hoặc hàng bụi cây. Không có người đang đi xe trong thể tích hộp. Đã xóa hộp. K1 đưa hộp r0 trở lại."
+1,L3,s01f19,3482,Car,Thuy,Nam,3,E6,chinh,co,K1,"[R-4N-02] Cam01, cam07 hoặc cam08 cho thấy hộp nằm trên bụi cây hoặc dải phân cách. Đã xóa hộp. K1 đưa hộp r0 trở lại."
+1,L3,s01f19,3483,Car,Thuy,Nam,3,E6,chinh,co,K1,"[R-4N-02] Cam01, cam07 hoặc cam08 cho thấy hộp nằm trên bụi cây hoặc dải phân cách. Đã xóa hộp. K1 đưa hộp r0 trở lại."
+1,L3,s01f19,3484,Car,Thuy,Nam,3,E6,chinh,co,K1,"[R-4N-02] Cam01, cam07 hoặc cam08 cho thấy hộp nằm trên bụi cây hoặc dải phân cách. Đã xóa hộp. K1 đưa hộp r0 trở lại."
+1,L3,s01f19,3485,Car,Thuy,Nam,3,E6,chinh,co,K1,"[R-4N-02] Cam01, cam07 hoặc cam08 cho thấy hộp nằm trên bụi cây hoặc dải phân cách. Đã xóa hộp. K1 đưa hộp r0 trở lại."
+1,L3,s01f28,3498,Car,Thuy,Nam,3,E1,nang,co,PL,"[R-4N-03] Cam06 thấy đầu cabin về bên trái ảnh. Hướng cũ lệch khoảng 176°. Xoay về yaw 1,55 rad."
+1,L3,s01f28,3498,Car,Thuy,Nam,3,E3,chinh,co,PL,"[R-4N-06] Hộp cũ cắt phần cabin trong cam06. Căn hộp 5,77 × 2,08 × 2,06 m bao cả cabin lẫn thùng theo ảnh và LiDAR."
+1,L3,s01f28,3498,Car,Thuy,Nam,3,E4,chinh,co,PL,[R-4N-05] Cam05 và cam06 thấy cabin trắng và thùng chở hàng. Đổi Car thành Truck.
+1,L3,s01f28,3501,Cyclist,Thuy,Nam,3,E6,chinh,khong,PL,"[R-4N-02] Cam06 bị thùng xe tải che theo hướng chiếu, còn cụm điểm xa. LOW_VISIBILITY, chưa xác nhận vật là Cyclist."
+1,L3,s01f28,3502,Cyclist,Thuy,Nam,3,E6,chinh,khong,PL,"[R-4N-02] Cam06 bị thùng xe tải che theo hướng chiếu, còn cụm điểm xa. LOW_VISIBILITY, cần xem cùng các hộp gần 3501 và 3502."
+1,L3,s01f28,3505,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Camera trước và sau chiếu hộp lên vùng xe gắn cảm biến. Tâm hộp cách gốc LiDAR dưới 1,4 m. Đã xóa hộp."
+1,L3,s01f28,3506,Cyclist,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Cam07 hoặc cam08 thấy cây, bụi và lề trong vùng chiếu. Đã xóa hộp."
+1,L3,s01f28,3507,Cyclist,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Cam07 hoặc cam08 thấy cây, bụi và lề trong vùng chiếu. Đã xóa hộp."
+1,L3,s01f28,3508,Car,Thuy,Nam,3,E7,chinh,khong,PL,"[R-4N-06] Cam09 thấy xe đi ngang gần mép hộp. Hộp chỉ có 19 điểm và đáy thấp hơn nền ước lượng khoảng 0,51 m. Cần tách xe đi ngang khỏi dải phân cách."
+1,L3,s01f28,3509,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Cam07 hoặc cam08 thấy cây, bụi và lề trong vùng chiếu. Đã xóa hộp."
+1,L3,s01f28,3510,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Cam07 hoặc cam08 thấy cây, bụi và lề trong vùng chiếu. Đã xóa hộp."
+1,L3,s01f28,3512,Car,Thuy,Nam,3,E6,chinh,co,PL,[R-4N-02] Cam08 thấy cây và xe hai bánh đỗ phía sau bụi. Không có vật tương ứng với lớp của hộp. Đã xóa hộp.
+1,L3,s01f28,3513,Cyclist,Thuy,Nam,3,E6,chinh,co,PL,[R-4N-02] Cam08 thấy cây và xe hai bánh đỗ phía sau bụi. Không có vật tương ứng với lớp của hộp. Đã xóa hộp.
+1,L3,s02f37,,Cyclist,Thuy,Nam,3,E5,nang,co,PL,"[R-4N-07] Cam01 và cam07 thấy người chạy xe máy trắng sát lề phải. Cụm điểm của người và xe nằm khoảng 8,2 m từ LiDAR. Thêm ID 3595."
+1,L3,s02f37,,Pedestrian,Thuy,Nam,3,E5,nang,co,PL,"[R-4N-07] Cam07 thấy hai người đi bộ gần nhau, một người đã có hộp 3530. Cụm LiDAR thứ hai nằm khoảng 9,5 m và hình chiếu cam07 và cam08 khớp người còn thiếu. Thêm ID 3596."
+1,L3,s02f37,3521,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Camera bên chiếu hộp lên cây, thảm cỏ hoặc lan can. Đã xóa hộp."
+1,L3,s02f37,3522,Car,Thuy,Nam,3,E6,chinh,co,PL,[R-4N-02] Cam08 hoặc cam09 cho thấy xe đạp đỗ trên vỉa hè. Không có ô tô ở vị trí hộp. Đã xóa hộp.
+1,L3,s02f37,3524,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Cam07 thấy thân cây và hai người đang đi bộ, không có ô tô tại cụm điểm. Đã xóa hộp."
+1,L3,s02f37,3525,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Camera bên chiếu hộp lên cây, thảm cỏ hoặc lan can. Đã xóa hộp."
+1,L3,s02f37,3526,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Camera trước và sau chiếu hộp lên vùng xe gắn cảm biến. Tâm hộp cách gốc LiDAR dưới 1,4 m. Đã xóa hộp."
+1,L3,s02f37,3527,Pedestrian,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Cam05, cam06 hoặc cam01 thấy hộp bám cột, thân cây hoặc tủ điện. Không có người hoặc người đi xe trong hộp. Đã xóa hộp."
+1,L3,s02f37,3528,Car,Thuy,Nam,3,E6,chinh,co,PL,[R-4N-02] Cam08 hoặc cam09 cho thấy xe đạp đỗ trên vỉa hè. Không có ô tô ở vị trí hộp. Đã xóa hộp.
+1,L3,s02f37,3529,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Camera bên chiếu hộp lên cây, thảm cỏ hoặc lan can. Đã xóa hộp."
+1,L3,s02f37,3532,Cyclist,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Cam05, cam06 hoặc cam01 thấy hộp bám cột, thân cây hoặc tủ điện. Không có người hoặc người đi xe trong hộp. Đã xóa hộp."
+1,L3,s02f37,3533,Cyclist,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Cam05, cam06 hoặc cam01 thấy hộp bám cột, thân cây hoặc tủ điện. Không có người hoặc người đi xe trong hộp. Đã xóa hộp."
+1,L3,s02f37,3534,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Camera bên chiếu hộp lên cây, thảm cỏ hoặc lan can. Đã xóa hộp."
+1,L3,s02f37,3536,Cyclist,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Cam05, cam06 hoặc cam01 thấy hộp bám cột, thân cây hoặc tủ điện. Không có người hoặc người đi xe trong hộp. Đã xóa hộp."
+1,L3,s02f37,3538,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Camera bên chiếu hộp lên cây, thảm cỏ hoặc lan can. Đã xóa hộp."
+1,L3,s02f37,3539,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Camera bên chiếu hộp lên cây, thảm cỏ hoặc lan can. Đã xóa hộp."
+1,L3,s02f37,3540,Pedestrian,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Cam05, cam06 hoặc cam01 thấy hộp bám cột, thân cây hoặc tủ điện. Không có người hoặc người đi xe trong hộp. Đã xóa hộp."
+1,L3,s02f37,3541,Pedestrian,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Cam05, cam06 hoặc cam01 thấy hộp bám cột, thân cây hoặc tủ điện. Không có người hoặc người đi xe trong hộp. Đã xóa hộp."
+1,L3,s02f37,3542,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Camera bên chiếu hộp lên cây, thảm cỏ hoặc lan can. Đã xóa hộp."
+1,L3,s02f37,3544,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Camera bên chiếu hộp lên cây, thảm cỏ hoặc lan can. Đã xóa hộp."
+1,L3,s03f16,3550,Truck,Thuy,Nam,3,E3,chinh,co,PL,"[R-4N-06] Cam05 và cam06 thấy thùng kéo dài qua bánh sau. Dải điểm LiDAR theo trục xe dài khoảng 5 m. Nới hộp 2,95 × 1,58 × 1,41 m thành 5,23 × 1,74 × 1,99 m và căn tâm theo cụm điểm."
+1,L3,s03f16,3552,Car,Thuy,Nam,3,E6,chinh,khong,PL,"[R-4N-02] Cam06 bị thùng xe tải che, hộp ở hơn 40 m và có 16 điểm. LOW_VISIBILITY, cần xem độ sâu để xác nhận xe phía sau."
+1,L3,s03f16,3554,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Cam01 và cam08 chiếu vào bồn cây, cột hoặc vật cạnh tường. Không có ô tô tại vị trí hộp. Đã xóa hộp."
+1,L3,s03f16,3555,Car,Thuy,Nam,3,E7,chinh,khong,PL,[R-4N-06] Cam09 thấy xe tối trong vùng chiếu nhưng chỉ 14 điểm nằm trong hộp. Cần xác nhận tâm theo cụm đúng.
+1,L3,s03f16,3556,Car,Thuy,Nam,3,E6,chinh,co,PL,[R-4N-02] Cam08 hoặc cam09 cho thấy hộp ở mép hàng rào công trường và bụi cây. Đã xóa hộp.
+1,L3,s03f16,3558,Car,Thuy,Nam,3,E6,chinh,co,PL,[R-4N-02] Cam08 hoặc cam09 cho thấy hộp ở mép hàng rào công trường và bụi cây. Đã xóa hộp.
+1,L3,s03f16,3563,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Camera trước và sau chiếu hộp lên vùng xe gắn cảm biến. Tâm hộp cách gốc LiDAR dưới 1,4 m. Đã xóa hộp."
+1,L3,s03f16,3567,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Cam01 và cam07 thấy đoạn bồn hoa, bó vỉa và vạch mũi tên trong vùng chiếu. Đã xóa hộp."
+1,L3,s04f33,3578,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Cam05 hoặc cam06 thấy cọc tiêu và lan can bên kia đường trong vùng chiếu. Hộp lần lượt chỉ có 6, 11 hoặc 20 điểm. Đã xóa hộp."
+1,L3,s04f33,3579,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Camera trước và sau chiếu hộp lên vùng xe gắn cảm biến. Tâm hộp cách gốc LiDAR dưới 1,4 m. Đã xóa hộp."
+1,L3,s04f33,3580,Car,Thuy,Nam,3,E1,chinh,co,PL,[R-4N-03] Cam07 thấy bánh trước ở phía xe đi tới. Xoay trục cũ khoảng 83° để hướng theo xe.
+1,L3,s04f33,3580,Car,Thuy,Nam,3,E3,chinh,co,PL,"[R-4N-06] Hộp Car cũ phủ ra nền đường và lệch khỏi thân xe. Căn lại hộp 1,91 × 0,74 × 1,79 m theo cụm điểm và ảnh cam07."
+1,L3,s04f33,3580,Car,Thuy,Nam,3,E4,chinh,co,PL,[R-4N-05] Cam07 và cam08 thấy người đang chạy xe máy. Đổi Car thành Cyclist và gán một hộp cho cả người lẫn xe.
+1,L3,s04f33,3581,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Cam05 hoặc cam06 thấy cọc tiêu và lan can bên kia đường trong vùng chiếu. Hộp lần lượt chỉ có 6, 11 hoặc 20 điểm. Đã xóa hộp."
+1,L3,s04f33,3582,Car,Thuy,Nam,3,E6,chinh,co,PL,[R-4N-02] Cam06 chiếu hộp lên thân cây sau tường rào. Đã xóa hộp.
+1,L3,s04f33,3584,Cyclist,Thuy,Nam,3,E6,chinh,khong,PL,"[R-4N-02] Cam05 bị lan can che. LOW_VISIBILITY, cần xác định có người đi xe ở phía sau."
+1,L3,s04f33,3585,Car,Thuy,Nam,3,E6,chinh,co,PL,"[R-4N-02] Cam05 hoặc cam06 thấy cọc tiêu và lan can bên kia đường trong vùng chiếu. Hộp lần lượt chỉ có 6, 11 hoặc 20 điểm. Đã xóa hộp."
+1,L3,s04f33,3586,Car,Thuy,Nam,3,E6,chinh,khong,PL,"[R-4N-02] Cam05 bị lan can che và hộp chứa 13 điểm. LOW_VISIBILITY, cần đối chiếu cùng cam09."
+1,L3,s04f33,3587,Cyclist,Thuy,Nam,3,E6,chinh,khong,PL,"[R-4N-02] Cam05 bị lan can che và vùng chiếu trùng cọc tiêu. LOW_VISIBILITY, cần đối chiếu cùng cam09."
+1,L3,s04f33,3589,Car,Thuy,Nam,3,E6,chinh,khong,PL,"[R-4N-02] Cam05 bị lan can che và hộp chứa 40 điểm. LOW_VISIBILITY, chưa xác nhận có xe phía sau."
+1,L3,s04f33,3590,Car,Thuy,Nam,3,E6,chinh,khong,PL,"[R-4N-02] Cam05 bị lan can che và hộp chứa 23 điểm. LOW_VISIBILITY, cần tìm cụm xe riêng."
