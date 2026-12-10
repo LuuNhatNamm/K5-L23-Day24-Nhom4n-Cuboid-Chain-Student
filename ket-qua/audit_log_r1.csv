@@ -1,8 +1,4 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
-1,L3,s01f03,3440,Car,Thủy,Quang,2,E4,chinh,co,PL,Ảnh camera cho thấy xe có cabin và thùng chở hàng; đổi nhãn Car thành Truck.
-1,L3,s03f16,3550,Car,Thủy,Quang,2,E4,chinh,co,PL,"Ảnh cam05/cam06 cho thấy xe tải thùng; đổi nhãn Car thành Truck. Hình học vẫn cần sửa, ghi E3 riêng."
-1,L3,s03f16,3550,Truck,Thủy,Quang,2,E3,chinh,khong,PL,"Cuboid hiện tại dài 2.95 m, rộng 1.58 m, cao 1.41 m và không khớp xe tải trong ảnh; cần chỉnh trên CVAT."
-1,L3,s01f03,,Bus,Thủy,Quang,2,E5,chinh,khong,PL,Thiếu hộp Bus; ghi chú gán thử nêu vật ở khoảng 38.4 m. 
-1,L3,s01f19,,Bus,Thủy,Quang,2,E5,nang,khong,PL,Thiếu hộp Bus; camera thấy xe buýt ở khoảng 23.4 m. 
+,L3,s03f16,,Car,Thủy,Quang,2,E5,nang,co,T,"K1 xác nhận xe Car bị thiếu trong bản T: thấy xe SUV đỏ ở camera cam01 và hộp pre-label #3559 có 1.395 điểm LiDAR trong hộp, cách gốc khoảng 8,2 m; đã phục hồi hộp #3559 vào r1_L3_K1.csv."
 1,L1,s01f05,467,Car,Thủy,Quang,3,E3,chinh,khong,PL,Chiều cao 2.516 m vượt dung sai kích thước cho Car theo kiểm ±15%; phát hiện ở lượt K2.
 1,L1,s02f15,529,Cyclist,Thủy,Quang,3,E3,chinh,khong,PL,Chiều dài 1.345 m vượt dung sai kích thước cho Cyclist theo kiểm ±15%; phát hiện ở lượt K2.

@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phân công nhóm · Lab 24 Dây chuyền cuboid</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172a25;
+      --muted: #495d54;
+      --accent: #0c6549;
+      --line: #c8d8cf;
+      --soft: #eaf5ee;
+      --paper: #fff;
+      --canvas: #f4f7f3;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--canvas);
+      font: 1rem / 1.55 "Segoe UI", system-ui, sans-serif;
+    }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:focus-visible, input:focus-visible {
+      outline: 3px solid #835500;
+      outline-offset: 3px;
+    }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2, h3 { line-height: 1.2; }
+    h1 { font-size: clamp(2rem, 1.45rem + 2.8vw, 3.75rem); letter-spacing: -.035em; }
+    h2 { margin-block-end: .75rem; font-size: 1.5rem; }
+    h3 { font-size: 1.125rem; }
+    code { font-size: .88em; overflow-wrap: anywhere; }
+    ul { margin-block: .7rem 0; padding-inline-start: 1.25rem; }
+    li + li { margin-block-start: .35rem; }
+    .wrap { max-inline-size: 70rem; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
+    .hero { background: #123c30; color: #f8fffa; border-block-end: .3rem solid #8cba9c; }
+    .hero .wrap { padding-block: clamp(1.4rem, 4vw, 3rem); }
+    .hero p { color: #deefe4; }
+    .hero h1 { margin-block: .35rem .65rem; }
+    .hero nav { display: flex; flex-wrap: wrap; gap: .25rem 1.4rem; margin-block-start: .85rem; }
+    .hero a { color: #f8fffa; display: inline-block; padding-block: .3rem; }
+    .hero a:focus-visible { outline-color: #ffdf88; }
+    main { padding-block: 1.5rem 2.5rem; }
+    main > section + section { margin-block-start: 1.9rem; }
+    .members { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: .9rem; }
+    .member, .panel { background: var(--paper); border: 1px solid var(--line); border-radius: .65rem; }
+    .member { padding: 1rem 1.15rem; }
+    .lead { background: var(--soft); border-inline-start: .3rem solid var(--accent); }
+    .role { color: var(--accent); font-weight: 700; margin-block-end: .35rem; }
+    .meta { color: var(--muted); font-size: .9rem; margin-block-start: .25rem; }
+    .note { color: var(--muted); margin-block: .65rem 0; }
+    .panel { padding: .85rem 1rem; }
+    table { inline-size: 100%; border-collapse: collapse; text-align: start; }
+    caption { text-align: start; color: var(--muted); padding-block-end: .6rem; }
+    th, td { text-align: start; vertical-align: top; padding: .65rem .55rem; border-block-end: 1px solid var(--line); }
+    thead { background: var(--soft); }
+    tbody tr:last-child > * { border-block-end: 0; }
+    .milestones { min-inline-size: 0; margin: 0; }
+    .milestones legend { padding-inline: .3rem; font-weight: 650; }
+    .checkpoint {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      align-items: start;
+      gap: .75rem;
+      padding-block: .75rem;
+    }
+    .checkpoint + .checkpoint { border-block-start: 1px solid var(--line); }
+    .checkpoint input { inline-size: 1.25rem; block-size: 1.25rem; margin: .15rem 0 0; accent-color: var(--accent); }
+    .checkpoint label { display: block; min-block-size: 1.5rem; font-weight: 700; cursor: pointer; }
+    .checkpoint p { margin-block-start: .15rem; }
+    .checkpoint:has(input:checked) label { color: var(--accent); }
+    footer { padding-block: 1rem 1.5rem; border-block-start: 1px solid var(--line); }
+    footer nav { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
+
+    @media (max-width: 34rem) {
+      th, td { padding-inline: .25rem; font-size: .9rem; }
+      .panel { padding-inline: .6rem; }
+    }
+
+    @media print {
+      body, .hero, .member, .panel { background: #fff; color: #000; }
+      .hero p { color: #000; }
+      .hero .wrap { padding-block: .5rem; }
+      .hero nav, footer, #storage-hint { display: none; }
+      .member, .checkpoint, tr { break-inside: avoid; }
+      h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p>Lab 24 · Dây chuyền cuboid</p>
+      <h1>Phân công nhóm</h1>
+      <p>4 thành viên · 24 frame theo danh sách Coach cấp · 2 vòng kiểm chéo</p>
+      <nav aria-label="Mục trên trang">
+        <a href="#phan-vai">Phân vai</a>
+        <a href="#lich-chuyen">Lịch kiểm chéo</a>
+        <a href="#ban-giao">Mốc bàn giao</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="phan-vai">
+      <h2>Ai phụ trách việc gì?</h2>
+      <div class="members">
+        <article class="member lead">
+          <p class="role">L1 · Nhóm trưởng</p>
+          <h3>Lưu Nhật Nam</h3>
+          <p class="meta">MSSV 2A202603243</p>
+          <ul>
+            <li>Nhận frame và SEED từ Coach. Lập <code>TEAM.md</code>, <code>session.md</code> và lịch chuyền hai vòng. Theo dõi tiến độ, nhận tệp và xử lý vướng mắc ở từng mốc.</li>
+            <li><strong>Chủ trì và chốt <code>guideline_v0.md</code> và <code>guideline_v1.md</code>.</strong> Ở v0, chốt ít nhất 5 quy tắc đo được và cách áp dụng mã lỗi E1–E8. Ở v1, cập nhật các quy tắc theo đề xuất Coach đã duyệt và ghi mã đề xuất vào changelog.</li>
+            <li>Gom snapshot, audit, đề xuất và kết quả QC5. Khóa bản nhãn v1 cùng Quang trước nghiệm thu.</li>
+            <li><strong>Viết toàn bộ báo cáo nhóm</strong> gồm báo cáo script, hai báo cáo thành viên, quyết định QC5, báo cáo Gold và PDF 5 slide. Soát <code>ket-qua/</code> và đưa hồ sơ lên fork nhóm.</li>
+          </ul>
+        </article>
+        <article class="member">
+          <p class="role">L2 · Công cụ và script QC</p>
+          <h3>Lê Hoàng Đức</h3>
+          <p class="meta">MSSV 2A202603334</p>
+          <ul>
+            <li>Hỗ trợ kiểm CVAT/SDK, tạo task và chạy PointPillars nếu cần. Giúp cả nhóm dùng cùng cấu hình và xuất CSV đúng tên.</li>
+            <li>Chủ trì <code>checks.py</code> với ít nhất 6 luật. Phối hợp thử luật, chạy đánh giá trên toàn bộ snapshot trước lượt kiểm và hướng dẫn chạy cổng QC vòng 2.</li>
+            <li>Gửi Nam mã nguồn, số liệu precision/recall kèm tử số và mẫu số, ca cờ đúng hoặc cờ nhầm đã kiểm lại và số cờ vòng 2.</li>
+          </ul>
+        </article>
+        <article class="member">
+          <p class="role">L3 · Rà ca khó và đề xuất quy tắc</p>
+          <h3>Trần Hữu Thủy</h3>
+          <p class="meta">MSSV 2A202604042</p>
+          <ul>
+            <li>Gán thử 2 frame theo 5 lớp và rà cách dùng mã lỗi E1–E8. Gửi Nam ví dụ về các trường hợp mơ hồ và tiêu chí đo được để Nam chốt v0.</li>
+            <li>Đối chiếu ca khó với bằng chứng trong audit. Chuẩn bị ít nhất 3 đề xuất sửa quy tắc cùng ví dụ và số liệu để Nam trình Coach.</li>
+            <li>Đối chiếu đề xuất đã duyệt với các ca khó và gửi Nam căn cứ để cập nhật guideline v1.</li>
+          </ul>
+        </article>
+        <article class="member">
+          <p class="role">L4 · Điều phối lấy mẫu và quét frame</p>
+          <h3>Nguyễn Mạnh Quang</h3>
+          <p class="meta">MSSV 2A202603241</p>
+          <ul>
+            <li>Cùng Nam xác nhận bộ snapshot K2 vòng 2. Lập danh sách lấy mẫu và chia người kiểm hộp, quét frame để tìm E5.</li>
+            <li>Đối chiếu hạn ngạch, hỗ trợ xác minh lỗi nặng và đánh dấu ca còn chờ phân xử.</li>
+            <li>Gửi Nam seed lấy mẫu, danh sách frame, các dòng kiểm đã xác minh và bằng chứng để Nam lập hai CSV và chốt quyết định lô.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="lich-chuyen">
+      <h2>Lịch kiểm chéo hai vòng</h2>
+      <div class="panel">
+        <table>
+          <caption>Mỗi phần có 6 frame. Tác giả sửa trước, K1 kiểm lượt hai và K2 kiểm lượt ba.</caption>
+          <thead>
+            <tr><th scope="col">Phần</th><th scope="col">Tác giả</th><th scope="col">Vòng 1<br>K1 → K2</th><th scope="col">Vòng 2<br>K1 → K2</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">L1</th><td>Nam</td><td>Đức → Thủy</td><td>Thủy → Đức</td></tr>
+            <tr><th scope="row">L2</th><td>Đức</td><td>Thủy → Quang</td><td>Quang → Thủy</td></tr>
+            <tr><th scope="row">L3</th><td>Thủy</td><td>Quang → Nam</td><td>Nam → Quang</td></tr>
+            <tr><th scope="row">L4</th><td>Quang</td><td>Nam → Đức</td><td>Đức → Nam</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Cả bốn người đều làm tác giả một phần và kiểm hai phần khác mỗi vòng. Task ở máy tác giả. Người vừa hoàn tất lượt xuất snapshot ngay, ghi audit theo vai của mình và gửi Nam đường dẫn tệp. Vòng 2 chạy <code>checks.py</code> trước khi chuyền, xử lý cờ hoặc ghi lý do giữ lại.</p>
+    </section>
+
+    <section id="ban-giao">
+      <h2>Mốc bàn giao cho Nam</h2>
+      <fieldset class="panel milestones" aria-describedby="handoff-hint">
+        <legend>Đánh dấu khi đã nhận và kiểm đủ</legend>
+        <p id="handoff-hint" class="note">Khi gửi tiến độ, ghi phần việc, vòng và lượt, tệp đã có và vướng mắc cần xử lý. Các mốc dưới đây theo lịch lab.</p>
+
+        <div class="checkpoint">
+          <input type="checkbox" id="prelabel">
+          <div><label for="prelabel">14:45 · Chốt phân vai và pre-label</label>
+            <p>Đủ task ID, đúng 6 frame mỗi phần và 4 CSV <code>r0</code>. Thủy gửi kết quả gán thử. Nam chốt <code>guideline_v0.md</code> và lưu lịch, vai trò cùng dấu vết danh sách frame.</p></div>
+        </div>
+        <div class="checkpoint">
+          <input type="checkbox" id="round-one">
+          <div><label for="round-one">15:30 · Khép vòng 1</label>
+            <p>Cả nhóm gửi 12 snapshot T/K1/K2 và các dòng audit có mã lỗi, mức, nguồn lỗi và bằng chứng. Nam hợp nhất nhật ký và xác nhận bộ <code>r1_*_K2.csv</code>.</p></div>
+        </div>
+        <div class="checkpoint">
+          <input type="checkbox" id="change">
+          <div><label for="change">16:30 · Chốt script, mục tiêu và guideline v1</label>
+            <p>Đức gửi script và số liệu vòng 1. Thủy bàn giao đề xuất và căn cứ. Mỗi người gửi một điểm yếu, một hành động, số vòng 1 và mục tiêu vòng 2. Nam chốt <code>guideline_v1.md</code> theo nội dung Coach duyệt, ghi changelog và phát lịch đã đổi K1/K2.</p></div>
+        </div>
+        <div class="checkpoint">
+          <input type="checkbox" id="round-two">
+          <div><label for="round-two">17:10 · Khóa bản nhãn v1</label>
+            <p>Đủ 12 snapshot vòng 2, audit, số cờ đã xử lý hoặc còn lại có lý do và chỉ số cá nhân đo lại. Nam và Quang chốt bộ <code>r2_*_K2.csv</code>, danh sách frame, guideline và mốc commit dùng cho QC5 và Gold.</p></div>
+        </div>
+        <div class="checkpoint">
+          <input type="checkbox" id="qc-results">
+          <div><label for="qc-results">17:35 · Chốt QC5 và số liệu Gold</label>
+            <p>Quang điều phối kiểm ≥60 hộp trong 50 m, ≥10 hộp mỗi phần, ≥6 hộp ở frame khó và ít nhất 1 Truck hoặc Bus nếu có. Lấy cả dải trên 30–50 m nếu có hộp và quét ≥1 frame mỗi phần để tìm E5. Nam nhận bằng chứng, lập hai CSV, ghi quyết định lô và số Gold Coach công bố.</p></div>
+        </div>
+        <div class="checkpoint">
+          <input type="checkbox" id="submission">
+          <div><label for="submission">18:00 · Chốt hồ sơ và exit ticket</label>
+            <p>Nam hoàn thiện báo cáo và PDF 5 slide, kiểm 28 snapshot cùng các tệp còn lại bằng <code>python -m labkit --checkpoint submit</code>. Mỗi người làm exit ticket riêng và nộp URL fork trên LMS theo hạn của lớp.</p></div>
+        </div>
+        <p id="storage-hint" class="meta" hidden></p>
+      </fieldset>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <nav aria-label="Tài liệu Lab 24">
+        <a href="../docs/lab-day24.html">Hướng dẫn lab</a>
+        <a href="../ngay-24/lab-24.md">Lệnh thực hành</a>
+        <a href="../docs/qc5.html">Phiếu QC5</a>
+        <a href="../SUBMISSION.md">Hồ sơ nộp</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    const storageHint = document.querySelector('#storage-hint');
+    const checkpoints = document.querySelectorAll('.checkpoint input');
+    const checkpointKey = 'day24-phan-cong-nam:';
+
+    function showStorageHint(message) {
+      storageHint.textContent = message;
+      storageHint.hidden = false;
+    }
+
+    const temporaryHint = 'Trình duyệt chỉ giữ dấu tích khi trang này còn mở.';
+    try {
+      for (const checkpoint of checkpoints) {
+        const key = checkpointKey + checkpoint.id;
+        checkpoint.checked = localStorage.getItem(key) === '1';
+        checkpoint.addEventListener('change', () => {
+          try {
+            localStorage.setItem(key, checkpoint.checked ? '1' : '0');
+          } catch {
+            showStorageHint(temporaryHint);
+          }
+        });
+      }
+      showStorageHint('Dấu tích lưu trên trình duyệt này khi bộ nhớ cục bộ khả dụng.');
+    } catch {
+      showStorageHint(temporaryHint);
+    }
+  </script>
+</body>
+</html>
