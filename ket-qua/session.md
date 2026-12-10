@@ -55,3 +55,9 @@ Mỗi phần có đủ 4 snapshot, mỗi snapshot có đúng 6 frame theo lịch
 - Tệp mới của Đức tại `duc@aa0f2ec` có 5 dòng K1 L1, 2 dòng về L4 và 68 dòng gán tác giả L2. Đã gộp 5 dòng K1 L1 sau khi đối chiếu số thứ tự dòng với ID trong bản T và các thay đổi trong K1. Chuẩn hóa `02f15` thành `s02f15`, `s03f56` thành `s03f55` theo snapshot. Ca E5 để trống ID trước kiểm và ghi ID mới 529 trong ghi chú.
 - Đức xác nhận ca `s03f08` là `Car` và mục 65 tại `s05f19` là hộp gán thêm. Đã gộp cả hai vào L4 K2 dưới mã E5 mức nặng, với ID sau kiểm lần lượt là `594` và `595`. Ca `s05f19` khớp vị trí hộp r0 ID `71` bị bỏ khỏi T. Chín hộp L4 K2 quay về giá trị `occluded` của T vẫn cần xác nhận riêng.
 - Thủy cần xác nhận nhật ký thay đổi `occluded` ở L1 K2. Đối chiếu hai snapshot cho thấy hộp `526` trong K1 thành `3727` trong K2 ở `s03f55`, với `occluded` đổi từ 1 thành 0.
+
+## Vòng 2
+
+- Theo xác nhận của Nam ngày 11/12/2026, Coach đã duyệt ĐX-01, ĐX-02, ĐX-03 và ĐX-04. Nhóm áp dụng các thay đổi trong `guideline_v1.md` và ghi trạng thái trong `cr_form.csv`.
+- `schedule_r2.csv` giữ nguyên tác giả, 24 frame và thứ tự của vòng 1. Hai vai K1/K2 được đổi chỗ. Snapshot mở đầu của mỗi lượt T là bản K2 vòng 1 của phần tương ứng.
+- Nam đã xuất bản T vòng 2 của L1 từ task 5, job 5 trên CVAT local. Snapshot có 68 hộp trên 6 frame. Kết quả kiểm và lý do của 15 cờ còn lại nằm trong `qc_gate_r2_L1_T.md`. Lượt kế tiếp của L1 là K1 của Thủy.
