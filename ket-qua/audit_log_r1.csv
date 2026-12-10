@@ -1,4 +1,5 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
 ,L3,s03f16,,Car,Thủy,Quang,2,E5,nang,co,T,"K1 xác nhận xe Car bị thiếu trong bản T: thấy xe SUV đỏ ở camera cam01 và hộp pre-label #3559 có 1.395 điểm LiDAR trong hộp, cách gốc khoảng 8,2 m; đã phục hồi hộp #3559 vào r1_L3_K1.csv."
-1,L1,s01f05,467,Car,Thủy,Quang,3,E3,chinh,khong,PL,Chiều cao 2.516 m vượt dung sai kích thước cho Car theo kiểm ±15%; phát hiện ở lượt K2.
-1,L1,s02f15,529,Cyclist,Thủy,Quang,3,E3,chinh,khong,PL,Chiều dài 1.345 m vượt dung sai kích thước cho Cyclist theo kiểm ±15%; phát hiện ở lượt K2.
+1,L2,s05f16,3657,Bus,Đức,Quang,3,E4,chinh,co,T,"K2 đối chiếu ảnh cam05: xe trắng có khoang hành khách/cửa sổ dọc thân là Bus, không phải Truck; kích thước 10,68 x 3,31 x 3,57 m nằm trong dung sai của lớp Bus."
+1,L2,s05f16,3658,Truck,Đức,Quang,3,E3,chinh,co,T,"K2 đối chiếu LiDAR ở s05f16: giảm rộng từ 3,73 m xuống 2,98 m; bề rộng 2,98 m giữ 350/358 điểm trong cuboid và nằm trong ngưỡng Truck ±15%."
+

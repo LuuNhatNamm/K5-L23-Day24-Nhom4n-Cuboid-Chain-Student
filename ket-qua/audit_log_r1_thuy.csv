@@ -1,4 +1,0 @@
-round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
-1,L2,s05f16,455,Truck,Đức,Thủy,2,E3,chinh,khong,T,"Đối chiếu r1_L2_T.csv với Bảng 4.3. Hộp rộng 3,31 m, vượt giới hạn 2,60 m của Truck và ngưỡng dung sai +15% là 2,99 m. Cần xem ảnh và LiDAR để xác định lớp và cách chỉnh."
-1,L2,s05f16,456,Truck,Đức,Thủy,2,E3,chinh,khong,T,"Đối chiếu r1_L2_T.csv với Bảng 4.3. Hộp rộng 3,73 m, vượt giới hạn 2,60 m của Truck và ngưỡng dung sai +15% là 2,99 m. Cần xem ảnh và LiDAR để xác định lớp và cách chỉnh."
-1,L3,s03f16,,Car,Thủy,Quang,2,E5,nang,co,T,"K1 xác nhận xe Car bị thiếu trong bản T: thấy xe SUV đỏ ở camera cam01 và hộp pre-label #3559 có 1.395 điểm LiDAR trong hộp, cách gốc khoảng 8,2 m; đã phục hồi hộp #3559 vào r1_L3_K1.csv."
