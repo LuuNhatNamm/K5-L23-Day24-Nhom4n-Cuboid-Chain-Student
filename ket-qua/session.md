@@ -34,6 +34,7 @@
 
 ## Đối chiếu bàn giao L3 vòng 1
 
-- Snapshot T lấy từ nhánh `thuy` tại `72f13f8` (129 hộp). Snapshot K1 lấy từ nhánh `quang` tại `cc8df15` (162 hộp). Hai tệp gốc lưu trong `snapshots/`.
-- K1 trùng pre-label r0 ngoài hai lượt đổi lớp. So với T, K1 đưa 37 ID r0 trở lại và làm mất 4 ID T đã thêm. K2 bắt đầu từ đúng snapshot K1, kiểm lại theo ảnh và LiDAR, xóa 29 trong 37 hộp được đưa trở lại và khôi phục 4 hộp T bị mất.
-- Nhật ký K1 trên nhánh `quang` mô tả lượt kiểm trên r0. Nhật ký vòng 1 trong nhánh này có các dòng K2 do Nam ghi từ snapshot K1 thực tế. Các dòng `da_sua=khong` cần phân xử.
+- Bản r0 và T lấy từ nhánh `thuy` tại `c2559c5`. Bản r0 có 162 hộp, đã sửa tên cột `iêframe` thành `frame`. Bản T có 69 hộp.
+- Bản K1 có 70 hộp, lấy từ commit `7b65f9f` trên nhánh `quang` và xác nhận lại tại `9de4d15`. K1 giữ bản T và khôi phục xe `3559` ở `s03f16`.
+- Nam kiểm K2 trên bản K1 70 hộp bằng LiDAR và ảnh chiếu. K2 bổ sung 10 hộp, xóa 4 hộp ma và căn lại 2 hộp Truck. Bản xuất từ CVAT local task 4, job 4 có 76 hộp trên đúng 6 frame. Giữ ID bàn giao cho các hộp có sẵn và cấp ID riêng cho hộp mới.
+- Audit L3 gồm 1 dòng K1 của Quang và 29 dòng K2 của Nam. Trong K2 có 16 dòng đã xử lý và 13 dòng cần phân xử. Lịch sử bản T, K1 và K2 trước khi đối chiếu lại nằm ở commit `b2e5bc4` trên nhánh `LuuNam`.
