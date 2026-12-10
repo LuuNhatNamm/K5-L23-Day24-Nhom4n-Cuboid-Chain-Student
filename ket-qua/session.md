@@ -1,0 +1,27 @@
+# Phiên Lab 24 · Nhóm 4n
+
+- **Mã nhóm** Nhom4n. **Lớp** L23.
+- **Thứ tự thành viên** Nam, Đức, Thủy, Quang.
+- **Nguồn frame** Data-VF gồm 300 frame LiDAR trong 5 sequence.
+- **Cách lấy mẫu** Coach hướng dẫn nhóm tự bốc ngẫu nhiên. Nhóm lấy 24 frame duy nhất, giữ thứ tự bốc và chia 6 frame liên tiếp cho mỗi phần việc.
+- **Seed do nhóm dùng** `3895380092`.
+- **SHA256 danh sách frame** `121792a50860d26aa627f2253add9f048059042054036d01248f9183f81b37d5`.
+- **Cách tái lập** Liệt kê sequence theo số tăng dần. Trong mỗi sequence, sắp timestamp LiDAR tăng dần rồi đánh chỉ số từ 0. Từ danh sách mã đó, chạy `random.Random(seed).sample(pool, 24)` bằng Python 3.13 và giữ nguyên thứ tự kết quả.
+
+## Vai phụ trách
+
+| Thành viên | Trách nhiệm |
+| --- | --- |
+| Nam | Nhóm trưởng, chốt guideline v0/v1, tổng hợp audit và snapshot, viết báo cáo nhóm |
+| Đức | Công cụ CVAT, PointPillars và script QC |
+| Thủy | Rà ca khó, mã lỗi và chuẩn bị đề xuất quy tắc |
+| Quang | Điều phối mẫu QC5 và quét frame |
+
+## Lịch vòng 1
+
+| Phần | Frame | Tác giả | K1 | K2 | Task ID |
+| --- | --- | --- | --- | --- | --- |
+| L1 | s03f55, s01f32, s01f13, s02f15, s01f05, s02f41 | Nam | Đức | Thủy | Chờ tạo |
+| L2 | s05f16, s01f50, s01f49, s02f59, s01f30, s05f55 | Đức | Thủy | Quang | Chờ tạo |
+| L3 | s04f33, s01f19, s03f16, s01f28, s02f37, s01f03 | Thủy | Quang | Nam | Chờ tạo |
+| L4 | s04f10, s05f19, s05f14, s02f39, s03f08, s03f32 | Quang | Nam | Đức | Chờ tạo |
