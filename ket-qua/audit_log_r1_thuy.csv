@@ -1,3 +1,5 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
 1,L2,s05f16,455,Truck,Đức,Thủy,2,E3,chinh,khong,T,"Đối chiếu r1_L2_T.csv với Bảng 4.3. Hộp rộng 3,31 m, vượt giới hạn 2,60 m của Truck và ngưỡng dung sai +15% là 2,99 m. Cần xem ảnh và LiDAR để xác định lớp và cách chỉnh."
 1,L2,s05f16,456,Truck,Đức,Thủy,2,E3,chinh,khong,T,"Đối chiếu r1_L2_T.csv với Bảng 4.3. Hộp rộng 3,73 m, vượt giới hạn 2,60 m của Truck và ngưỡng dung sai +15% là 2,99 m. Cần xem ảnh và LiDAR để xác định lớp và cách chỉnh."
+1,L1,s01f05,467,Car,Nam,Thủy,3,E3,chinh,khong,T,"Rà số đo từ r1_L1_K1.csv. Hộp cao 2,516 m, vượt ngưỡng 2,415 m của luật kích thước có dung sai +15%. Cùng số đo xuất hiện trong bản T. Cần đối chiếu góc Side và camera để quyết định cách chỉnh."
+1,L1,s02f15,529,Cyclist,Nam,Thủy,3,E3,chinh,khong,K1,"Rà số đo từ r1_L1_K1.csv. Hộp dài 1,345 m, thấp hơn ngưỡng 1,360 m của luật kích thước có dung sai -15%. Không thấy hộp tương ứng ở vị trí này trong bản T. Cần đối chiếu góc Top và tình trạng che khuất trước khi chỉnh."
