@@ -1,29 +1,15 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
-1,L4,s02f39,92,Car,Quang,Nam,2,E6,chinh,co,PL,"[R-4N-02] Cam09 chỉ thấy mặt đường và lề, cam05 thấy lan can. Xóa hộp phủ lên nền, không có xe ở vị trí chiếu."
-1,L4,s02f39,,Car,Quang,Nam,2,E5,chinh,co,PL,"[R-4N-07] Van trắng trong cam09, phía sau xe 87. Cụm LiDAR ở khoảng 32 đến 35 m, tâm hộp mới khoảng 34,6 m. Đã thêm hộp theo cụm điểm và ảnh. ID hộp sau K1 461."
-1,L4,s03f08,96,Bus,Quang,Nam,2,E4,chinh,co,T,"[R-4N-05] Cam09 và cam05 cho thấy xe con, dài khoảng 4,32 m. Đổi Bus thành Car."
-1,L4,s03f08,98,Bus,Quang,Nam,2,E4,chinh,co,T,[R-4N-05] Cam01 và cam03 thấy van chở hàng với biển dịch vụ vận chuyển trên thân. Đổi Bus thành Truck.
-1,L4,s03f08,98,Bus,Quang,Nam,2,E2,chinh,co,PL,"[R-4N-04] Đáy cũ -1,28 m, hai vùng điểm đường cho cao độ khoảng -1,79 m. Kéo đáy xuống gần nền, mặt trên vẫn phủ cụm điểm mái."
-1,L4,s03f08,101,Car,Quang,Nam,2,E8,nhe,co,PL,[R-4N-01] Cam01 và cam03 thấy xe xa bị xe đen phía trước che phần dưới. Bật occluded.
-1,L4,s03f08,,Cyclist,Quang,Nam,2,E5,nang,khong,PL,"[R-4N-07] Cam07 thấy người đội mũ vàng ngồi trên xe hai bánh sát tường ở khoảng 10–12 m. Cụm điểm lẫn bồn cây và tường, cần tách phần bánh và thân xe trước khi đặt cuboid."
-1,L4,s03f32,116,Cyclist,Quang,Nam,2,E6,chinh,co,PL,[R-4N-02] Cam07 và cam08 cho thấy hộp phủ thân cây nhỏ và bãi cỏ. Xóa hộp.
-1,L4,s03f32,117,Car,Quang,Nam,2,E6,chinh,co,PL,[R-4N-02] Cam07 và cam08 cho thấy hộp phủ bụi cây trên lề. Xe phía sau không nằm ở cụm điểm của hộp. Xóa hộp.
-1,L4,s03f32,,Bus,Quang,Nam,2,E5,chinh,khong,PL,"[R-4N-07] Cam09 thấy Bus đỏ tại nhà chờ, có cụm điểm ở khoảng 30–40 m. Điểm thân xe lẫn điểm nhà chờ. Cần xác minh kích thước và ranh giới xe trước khi thêm."
-1,L4,s04f10,128,Car,Quang,Nam,2,E8,nhe,co,PL,[R-4N-01] Cam05 và cam09 thấy phần dưới xe bị hàng rào phân làn che. Bật occluded.
-1,L4,s04f10,,Bus,Quang,Nam,2,E5,nang,khong,PL,"[R-4N-07] Cam05 và cam09 thấy thân Bus xanh phía sau dải phân làn. Cụm ứng viên khoảng 20–30 m lẫn xe gần và hàng rào, cần chốt mặt trước và mặt sau trước khi thêm."
-1,L4,s05f14,135,Car,Quang,Nam,2,E8,nhe,co,PL,[R-4N-01] Cam01 và cam03 thấy xe trắng phía xa bị xe xám gần che phần dưới. Bật occluded.
-1,L4,s05f14,137,Car,Quang,Nam,2,E8,nhe,co,PL,"[R-4N-01] Cam09 thấy rõ phần mui, hàng cây ở dải phân cách che nửa dưới thân xe. Bật occluded."
-1,L4,s05f14,139,Car,Quang,Nam,2,E2,chinh,co,PL,"[R-4N-04] Cam08 và cam09 thấy bánh xe nằm dưới mép hộp. Đáy -1,31 m cao hơn nền hai vùng đo khoảng 0,38 m. Đưa đáy về -1,69 m và giữ mặt trên."
-1,L4,s05f14,141,Car,Quang,Nam,2,E8,nhe,co,PL,[R-4N-01] Cam01 và cam06 thấy cây ở dải phân cách che nửa dưới xe trắng. Bật occluded.
-1,L4,s05f14,142,Car,Quang,Nam,2,E8,nhe,co,PL,"[R-4N-01] Cam06 thấy mui xe phía sau hàng cây, phần thấp của thân xe bị che. Bật occluded."
-1,L4,s05f14,144,Car,Quang,Nam,2,E8,nhe,co,PL,[R-4N-01] Cam01 và cam03 thấy thân cây và hàng cây che phần giữa và dưới của chiếc van. Bật occluded.
-1,L4,s05f14,169,Car,Quang,Nam,2,E4,chinh,co,T,[R-4N-05] Cam09 nhận ra đầu cabin và mặt ca-lăng xe tải. Đổi Car thành Truck.
-1,L4,s05f14,169,Car,Quang,Nam,2,E2,chinh,co,T,"[R-4N-04] Hai vùng LiDAR xung quanh khớp nền -1,65 m. Đáy cũ -0,79 m, cao hơn nền 0,86 m. Đưa đáy về mặt đường và mở chiều cao để phủ cabin."
-1,L4,s05f14,169,Car,Quang,Nam,2,E3,chinh,khong,T,"[R-4N-06] Cụm cabin trong cam09 đo được đến z khoảng 1,12 m và bề ngang khoảng 2,3 m. Đã sửa cao và rộng. Chiều dài thùng sau chưa đủ bằng chứng, chuyển K2 kiểm tiếp."
-1,L4,s05f19,152,Car,Quang,Nam,2,E8,nhe,co,PL,[R-4N-01] Cam09 thấy thân cây và hàng cây che một phần xe trắng. Bật occluded.
-1,L4,s05f19,157,Car,Quang,Nam,2,E8,nhe,co,PL,[R-4N-01] Cam08 và cam09 thấy dải cây che rõ nửa dưới xe trắng. Bật occluded.
-1,L4,s05f19,166,Car,Quang,Nam,2,E6,chinh,co,PL,[R-4N-02] Cam01 và cam07 chiếu hộp vào hàng rào và thân cây. Hộp chứa 12 điểm và không bao chiếc xe trắng ở bên cạnh. Xóa hộp.
-1,L4,s05f19,,Car,Quang,Nam,2,E5,chinh,co,T,"[R-4N-07] Cam01 và cam07 thấy xe trắng khoảng 32,9 m. Hộp r0 ID 163 khớp xe và có 113 điểm, bị bỏ khỏi bản T. Đã phục hồi hộp và bật occluded do hàng cây che phía dưới. ID hộp sau K1 163."
+1,L1,s01f13,46,Cyclist,Nam,Duc,2,E6,chinh,co,PL,[R-4N-02] Đức ghi E6. Đối chiếu mục 22 theo thứ tự dữ liệu bản T: hộp có từ r0 và đã bị xóa ở K1.
+1,L1,s02f15,,Cyclist,Nam,Duc,2,E5,chinh,co,PL,"[R-4N-07] Đức ghi E5 ở s02f15. Đối chiếu snapshot cho thấy K1 thêm Cyclist ID 529 ở khoảng 39,9 m, không có hộp tương ứng ở r0 và T. Số 73 trong log gốc không phải ID CVAT."
+1,L1,s03f55,168,Cyclist,Nam,Duc,2,E6,chinh,co,PL,[R-4N-02] Đức ghi E6. Đối chiếu mục 62 theo thứ tự dữ liệu bản T: hộp có từ r0 và đã bị xóa ở K1.
+1,L1,s03f55,178,Cyclist,Nam,Duc,2,E6,chinh,co,PL,"[R-4N-02] Đức ghi E6. Đối chiếu mục 65 theo thứ tự dữ liệu bản T: hộp có từ r0 và đã bị xóa ở K1. Log gốc ghi s03f56, mục 65 trong bản T là s03f55."
+1,L1,s03f55,198,Pedestrian,Nam,Duc,2,E8,nhe,co,PL,[R-4N-01] Đức ghi E8 ở mục 69 của T. Đối chiếu hai snapshot thấy K1 bật occluded từ 0 lên 1. ID trong K1 là 526.
+1,L1,s01f05,467,Car,Nam,Thuy,3,E3,chinh,khong,T,"Rà số đo từ r1_L1_K1.csv. Hộp cao 2,516 m, vượt ngưỡng 2,415 m của luật kích thước có dung sai +15%. Cùng số đo xuất hiện trong bản T. Cần đối chiếu góc Side và camera để quyết định cách chỉnh."
+1,L1,s02f15,529,Cyclist,Nam,Thuy,3,E3,chinh,khong,K1,"Rà số đo từ r1_L1_K1.csv. Hộp dài 1,345 m, thấp hơn ngưỡng 1,360 m của luật kích thước có dung sai -15%. Không thấy hộp tương ứng ở vị trí này trong bản T. Cần đối chiếu góc Top và tình trạng che khuất trước khi chỉnh."
+1,L2,s05f16,455,Truck,Duc,Thuy,2,E3,chinh,khong,T,"Đối chiếu r1_L2_T.csv với Bảng 4.3. Hộp rộng 3,31 m, vượt giới hạn 2,60 m của Truck và ngưỡng dung sai +15% là 2,99 m. Cần xem ảnh và LiDAR để xác định lớp và cách chỉnh."
+1,L2,s05f16,456,Truck,Duc,Thuy,2,E3,chinh,khong,T,"Đối chiếu r1_L2_T.csv với Bảng 4.3. Hộp rộng 3,73 m, vượt giới hạn 2,60 m của Truck và ngưỡng dung sai +15% là 2,99 m. Cần xem ảnh và LiDAR để xác định lớp và cách chỉnh."
+1,L2,s05f16,3657,Truck,Duc,Quang,3,E4,chinh,co,T,"K2 đối chiếu ảnh cam05: xe trắng có khoang hành khách/cửa sổ dọc thân là Bus, không phải Truck; kích thước 10,68 x 3,31 x 3,57 m nằm trong dung sai của lớp Bus."
+1,L2,s05f16,3658,Truck,Duc,Quang,3,E3,chinh,co,T,"K2 đối chiếu LiDAR ở s05f16: giảm rộng từ 3,73 m xuống 2,98 m; bề rộng 2,98 m giữ 350/358 điểm trong cuboid và nằm trong ngưỡng Truck ±15%."
 1,L3,s03f16,,Car,Thuy,Quang,2,E5,nang,co,T,"K1 xác nhận xe Car bị thiếu trong bản T: thấy xe SUV đỏ ở camera cam01 và hộp pre-label #3559 có 1.395 điểm LiDAR trong hộp, cách gốc khoảng 8,2 m; đã phục hồi hộp #3559 vào r1_L3_K1.csv."
 1,L3,s01f03,,Car,Thuy,Nam,3,E5,chinh,co,T,"[R-4N-07] Cam05 cho thấy một xe con trắng tách biệt tại khoảng 49,0 m với 57 điểm trong hộp r0. Khôi phục hộp. ID 3444 trong K2."
 1,L3,s01f03,,Cyclist,Thuy,Nam,3,E5,nang,co,T,"[R-4N-07] Cam08 cho thấy người đang điều khiển xe hai bánh trước xe buýt. Hộp r0 ở khoảng 22,7 m có 85 điểm. Khôi phục hộp. ID 3448 trong K2."
@@ -54,3 +40,30 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L3,s03f16,3551,Car,Thuy,Nam,3,E4,chinh,khong,PL,[R-4N-05] Cam05 và cam09 cho thấy xe van có cửa kính hàng ghế trước và khoang sau bị khuất. Cần xác nhận khoang chở người hay hàng trước khi đổi lớp.
 1,L3,s03f16,3555,Car,Thuy,Nam,3,E7,chinh,khong,PL,[R-4N-06] Cam09 có xe trong vùng chiếu nhưng chỉ 14 điểm trong hộp. Chưa xác nhận tâm theo đúng cụm.
 1,L3,s04f33,,Car,Thuy,Nam,3,E5,chinh,co,T,"[R-4N-07] Cam09 thấy một xe sáng màu ở làn sát dải phân cách ở khoảng 46,3 m. Có 55 điểm trong hộp r0. Khôi phục hộp. ID 3573 trong K2."
+1,L4,s02f39,,Car,Quang,Nam,2,E5,chinh,co,PL,"[R-4N-07] Van trắng trong cam09, phía sau xe 87. Cụm LiDAR ở khoảng 32 đến 35 m, tâm hộp mới khoảng 34,6 m. Đã thêm hộp theo cụm điểm và ảnh. ID hộp sau K1 461."
+1,L4,s02f39,92,Car,Quang,Nam,2,E6,chinh,co,PL,"[R-4N-02] Cam09 chỉ thấy mặt đường và lề, cam05 thấy lan can. Xóa hộp phủ lên nền, không có xe ở vị trí chiếu."
+1,L4,s03f08,,Cyclist,Quang,Nam,2,E5,nang,khong,PL,"[R-4N-07] Cam07 thấy người đội mũ vàng ngồi trên xe hai bánh sát tường ở khoảng 10–12 m. Cụm điểm lẫn bồn cây và tường, cần tách phần bánh và thân xe trước khi đặt cuboid."
+1,L4,s03f08,96,Bus,Quang,Nam,2,E4,chinh,co,T,"[R-4N-05] Cam09 và cam05 cho thấy xe con, dài khoảng 4,32 m. Đổi Bus thành Car."
+1,L4,s03f08,98,Bus,Quang,Nam,2,E2,chinh,co,PL,"[R-4N-04] Đáy cũ -1,28 m, hai vùng điểm đường cho cao độ khoảng -1,79 m. Kéo đáy xuống gần nền, mặt trên vẫn phủ cụm điểm mái."
+1,L4,s03f08,98,Bus,Quang,Nam,2,E4,chinh,co,T,[R-4N-05] Cam01 và cam03 thấy van chở hàng với biển dịch vụ vận chuyển trên thân. Đổi Bus thành Truck.
+1,L4,s03f08,101,Car,Quang,Nam,2,E8,nhe,co,PL,[R-4N-01] Cam01 và cam03 thấy xe xa bị xe đen phía trước che phần dưới. Bật occluded.
+1,L4,s03f32,,Bus,Quang,Nam,2,E5,chinh,khong,PL,"[R-4N-07] Cam09 thấy Bus đỏ tại nhà chờ, có cụm điểm ở khoảng 30–40 m. Điểm thân xe lẫn điểm nhà chờ. Cần xác minh kích thước và ranh giới xe trước khi thêm."
+1,L4,s03f32,116,Cyclist,Quang,Nam,2,E6,chinh,co,PL,[R-4N-02] Cam07 và cam08 cho thấy hộp phủ thân cây nhỏ và bãi cỏ. Xóa hộp.
+1,L4,s03f32,117,Car,Quang,Nam,2,E6,chinh,co,PL,[R-4N-02] Cam07 và cam08 cho thấy hộp phủ bụi cây trên lề. Xe phía sau không nằm ở cụm điểm của hộp. Xóa hộp.
+1,L4,s04f10,,Bus,Quang,Nam,2,E5,nang,khong,PL,"[R-4N-07] Cam05 và cam09 thấy thân Bus xanh phía sau dải phân làn. Cụm ứng viên khoảng 20–30 m lẫn xe gần và hàng rào, cần chốt mặt trước và mặt sau trước khi thêm."
+1,L4,s04f10,128,Car,Quang,Nam,2,E8,nhe,co,PL,[R-4N-01] Cam05 và cam09 thấy phần dưới xe bị hàng rào phân làn che. Bật occluded.
+1,L4,s05f14,135,Car,Quang,Nam,2,E8,nhe,co,PL,[R-4N-01] Cam01 và cam03 thấy xe trắng phía xa bị xe xám gần che phần dưới. Bật occluded.
+1,L4,s05f14,137,Car,Quang,Nam,2,E8,nhe,co,PL,"[R-4N-01] Cam09 thấy rõ phần mui, hàng cây ở dải phân cách che nửa dưới thân xe. Bật occluded."
+1,L4,s05f14,139,Car,Quang,Nam,2,E2,chinh,co,PL,"[R-4N-04] Cam08 và cam09 thấy bánh xe nằm dưới mép hộp. Đáy -1,31 m cao hơn nền hai vùng đo khoảng 0,38 m. Đưa đáy về -1,69 m và giữ mặt trên."
+1,L4,s05f14,141,Car,Quang,Nam,2,E8,nhe,co,PL,[R-4N-01] Cam01 và cam06 thấy cây ở dải phân cách che nửa dưới xe trắng. Bật occluded.
+1,L4,s05f14,142,Car,Quang,Nam,2,E8,nhe,co,PL,"[R-4N-01] Cam06 thấy mui xe phía sau hàng cây, phần thấp của thân xe bị che. Bật occluded."
+1,L4,s05f14,144,Car,Quang,Nam,2,E8,nhe,co,PL,[R-4N-01] Cam01 và cam03 thấy thân cây và hàng cây che phần giữa và dưới của chiếc van. Bật occluded.
+1,L4,s05f14,169,Car,Quang,Nam,2,E2,chinh,co,T,"[R-4N-04] Hai vùng LiDAR xung quanh khớp nền -1,65 m. Đáy cũ -0,79 m, cao hơn nền 0,86 m. Đưa đáy về mặt đường và mở chiều cao để phủ cabin."
+1,L4,s05f14,169,Car,Quang,Nam,2,E3,chinh,khong,T,"[R-4N-06] Cụm cabin trong cam09 đo được đến z khoảng 1,12 m và bề ngang khoảng 2,3 m. Đã sửa cao và rộng. Chiều dài thùng sau chưa đủ bằng chứng, chuyển K2 kiểm tiếp."
+1,L4,s05f14,169,Car,Quang,Nam,2,E4,chinh,co,T,[R-4N-05] Cam09 nhận ra đầu cabin và mặt ca-lăng xe tải. Đổi Car thành Truck.
+1,L4,s05f19,,Car,Quang,Nam,2,E5,chinh,co,T,"[R-4N-07] Cam01 và cam07 thấy xe trắng khoảng 32,9 m. Hộp r0 ID 163 khớp xe và có 113 điểm, bị bỏ khỏi bản T. Đã phục hồi hộp và bật occluded do hàng cây che phía dưới. ID hộp sau K1 163."
+1,L4,s05f19,152,Car,Quang,Nam,2,E8,nhe,co,PL,[R-4N-01] Cam09 thấy thân cây và hàng cây che một phần xe trắng. Bật occluded.
+1,L4,s05f19,157,Car,Quang,Nam,2,E8,nhe,co,PL,[R-4N-01] Cam08 và cam09 thấy dải cây che rõ nửa dưới xe trắng. Bật occluded.
+1,L4,s05f19,166,Car,Quang,Nam,2,E6,chinh,co,PL,[R-4N-02] Cam01 và cam07 chiếu hộp vào hàng rào và thân cây. Hộp chứa 12 điểm và không bao chiếc xe trắng ở bên cạnh. Xóa hộp.
+1,L4,s03f08,,Car,Quang,Duc,3,E5,nang,co,PL,"[R-4N-07] Đức xác nhận xe thiếu là Car. Đối chiếu snapshot thấy K2 thêm hộp ID 594 ở khoảng 25,7 m. Không thấy hộp tương ứng ở r0, T và K1."
+1,L4,s05f19,,Car,Quang,Duc,3,E5,nang,co,T,"[R-4N-07] Đức xác nhận mục 65 trong log là hộp gán thêm ở K2. Xe Car cách LiDAR khoảng 14,3 m, tương ứng hộp 71 trong r0 với tâm lệch 0,32 m. Hộp vắng trong T và K1, được thêm lại ở K2 với ID 595."
