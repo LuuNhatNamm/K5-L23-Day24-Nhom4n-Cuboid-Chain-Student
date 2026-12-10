@@ -21,7 +21,13 @@
 
 | Phần | Frame | Tác giả | K1 | K2 | Task ID |
 | --- | --- | --- | --- | --- | --- |
-| L1 | s03f55, s01f32, s01f13, s02f15, s01f05, s02f41 | Nam | Đức | Thủy | Chờ tạo |
+| L1 | s03f55, s01f32, s01f13, s02f15, s01f05, s02f41 | Nam | Đức | Thủy | 1 (job 1) |
 | L2 | s05f16, s01f50, s01f49, s02f59, s01f30, s05f55 | Đức | Thủy | Quang | Chờ tạo |
 | L3 | s04f33, s01f19, s03f16, s01f28, s02f37, s01f03 | Thủy | Quang | Nam | Chờ tạo |
 | L4 | s04f10, s05f19, s05f14, s02f39, s03f08, s03f32 | Quang | Nam | Đức | Chờ tạo |
+
+## Pre-label L1
+
+- Chạy PointPillars với cấu hình mặc định của Day 14 khi nhóm chưa chốt cấu hình chung.
+- Task CVAT 3D gồm 6 frame đúng lịch, mỗi frame có 7 ảnh camera. Đã nạp 199 cuboid và xuất `snapshots/r0_L1.csv` ngay sau khi nạp.
+- Số hộp theo frame theo thứ tự bốc gồm s03f55 (38), s01f32 (42), s01f13 (27), s02f15 (30), s01f05 (30), s02f41 (32).
