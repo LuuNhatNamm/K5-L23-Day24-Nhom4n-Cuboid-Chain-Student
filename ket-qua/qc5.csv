@@ -36,7 +36,7 @@ L3-04,L3,s01f03,3591,Pedestrian,19.178,cho_phan_xu,,,,co,Rà hỗ trợ bằng �
 L3-05,L3,s01f03,3594,Bus,38.446,sai,E8,nhe,R-4N-01,,Rà hỗ trợ bằng ảnh và LiDAR. Cam08/Cam09 thấy Bus bị xe trắng và lan can che thân dưới. Điểm trên Top vẫn bám thân xe buýt.
 L3-06,L3,s01f19,3458,Car,4.817,dung,,,,,"Rà hỗ trợ bằng ảnh và LiDAR. Cam06/Cam01 thấy đuôi và hông xe trắng, Top/Side có 2638 điểm và đáy cách nền ước lượng 0,17 m."
 L3-07,L3,s01f19,3460,Car,14.009,dung,,,,,"Rà hỗ trợ bằng ảnh và LiDAR. Cam09/Cam05 thấy đầu SUV xanh, Top có 708 điểm bám đầu và hông. Chênh đáy ước lượng 0,11 m."
-L3-08,L3,s01f19,3465,Car,41.207,sai,E8,nhe,R-4N-01,co,Rà hỗ trợ bằng ảnh và LiDAR. Cam09/Cam05 thấy xe xa bị xe gần che thân dưới. Top có 25 điểm. Cờ E2 chưa kết luận được vì không nhìn thấy tiếp xúc bánh với mặt đường.
+L3-08,L3,s01f19,3465,Car,41.207,sai,E2,chinh,R-4N-04,,"Cam05/Cam09 chiếu 28 điểm LiDAR lên mặt đường liền kề, mức z trung vị -1,584 m. Đáy hộp -1,142 m, cao khoảng 0,44 m. Xe gần cũng che thân dưới xe xa, có E8 nhẹ."
 L3-09,L3,s01f19,3593,Bus,23.444,dung,,,,,"Rà hỗ trợ bằng ảnh và LiDAR. Cam03/Cam01 thấy đuôi và thân Bus, đường viền khớp cụm 1451 điểm. Chênh đáy ước lượng 0,06 m."
 L3-10,L3,s01f28,3493,Car,33.658,sai,E8,nhe,R-4N-01,,"Rà hỗ trợ bằng ảnh và LiDAR. Cam09 thấy rõ xe xám cắt ngang, Cam08 thấy xe trắng tiền cảnh che một phần. Top còn 202 điểm. K2 để occluded=0."
 L3-11,L3,s01f28,3495,Car,44.071,dung,,,,,"Rà hỗ trợ bằng ảnh và LiDAR. Cam09/Cam08 thấy đầu xe trắng ở xa. Top có cụm riêng 48 điểm, chênh đáy ước lượng 0,18 m."
@@ -46,7 +46,7 @@ L3-14,L3,s03f16,3550,Truck,2.710,dung,,,,,"Rà hỗ trợ bằng ảnh và LiDAR
 L3-15,L3,s03f16,3555,Car,34.806,sai,E8,nhe,R-4N-01,co,"Rà hỗ trợ bằng ảnh và LiDAR. Cam09/Cam05 thấy hộp trên xe bị các xe gần che, còn 14 điểm. Chờ phân xử E2 vì mặt đỡ và bánh khuất ở vùng đo."
 L4-01,L4,s02f39,661,Car,31.517,dung,,,,,"Rà hỗ trợ bằng ảnh và LiDAR. Cam03/Cam01 thấy đuôi SUV trắng. Top 144 điểm, đáy cách nền ước lượng 0,10 m."
 L4-02,L4,s02f39,663,Car,23.224,dung,,,,,"Rà hỗ trợ bằng ảnh và LiDAR. Cam09 thấy đầu Audi màu trắng. Top có 207 điểm, đáy cách nền ước lượng 0,10 m."
-L4-03,L4,s03f08,676,Car,28.105,cho_phan_xu,,,,co,"Rà hỗ trợ bằng ảnh và LiDAR. Cam03/Cam01 xác nhận ô tô bị xe gần che và occluded=1. Cờ E2 chênh khoảng 0,40 m từ nền tự động, mức đáy chưa phân xử được do bánh bị che."
+L4-03,L4,s03f08,676,Car,28.105,sai,E2,chinh,R-4N-04,,"Cam07 thấy đuôi xe và phần bánh phía dưới đáy hộp. 58 điểm LiDAR trên cùng mặt đường có z trung vị -1,943 m. Đáy hộp -1,549 m, cao khoảng 0,39 m. Giữ nhận định occluded=1."
 L4-04,L4,s03f08,678,Truck,18.892,sai,E8,nhe,R-4N-01,,"Rà hỗ trợ bằng ảnh và LiDAR. Cam03/Cam01 thấy cabin và thùng xe tải nhỏ, xe hai bên che phần hông. Top có 310 điểm. K2 để occluded=0."
 L4-05,L4,s03f32,680,Car,7.488,dung,,,,,"Rà hỗ trợ bằng ảnh và LiDAR. Cam01/Cam07 xác nhận SUV trắng, cụm 2272 điểm. Chênh đáy ước lượng 0,19 m."
 L4-06,L4,s04f10,689,Car,29.225,sai,E8,nhe,R-4N-01,,Rà hỗ trợ bằng ảnh và LiDAR. Cam03/Cam01 thấy xe Audi sau lan can kim loại che gầm. Top có 93 điểm trong hộp. K2 để occluded=0.

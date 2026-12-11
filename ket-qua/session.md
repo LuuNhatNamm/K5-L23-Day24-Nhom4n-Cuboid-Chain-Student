@@ -69,16 +69,18 @@ Mỗi phần có đủ 4 snapshot, mỗi snapshot có đúng 6 frame theo lịch
 | Phần | Hộp T | Hộp K1 | Hộp K2 | Dòng audit đã gộp K1 / K2 |
 | --- | ---: | ---: | ---: | ---: |
 | L1 | 68 | 68 | 67 | 2 / 1 |
-| L2 | 65 | 65 | 65 | chờ Quang / 2 |
+| L2 | 65 | 65 | 65 | 4 / 2 |
 | L3 | 70 | 77 | 77 | 17 / chờ xác minh |
 | L4 | 65 | 63 | 66 | chờ Đức / 20 |
 
 - Đã gom đủ 12 snapshot từ `LuuNam@5355fc9`, `duc@a306e1f`, `thuy@d58298a` và `quang@6cc8d6c`. Mỗi snapshot phủ đúng 6 frame của lịch và mỗi cặp frame–ID là duy nhất. Tổng bản K2 có 275 cuboid trên 24 frame. [Bộ snapshot](snapshots/) · [Lịch vòng 2](schedule_r2.csv)
-- Audit chung có 42 dòng có căn cứ từ vòng 2, gồm 37 dòng của Nam, 4 dòng của Thủy và 1 dòng của Đức. Mỗi dòng được đối chiếu với lượt, frame và ID trên snapshot đầu vào. Với E5, ID trước kiểm để trống và ID hộp thêm ghi trong ghi chú. [Audit vòng 2](audit_log_r2.csv)
+- Audit chung có 46 dòng có căn cứ từ vòng 2, gồm 37 dòng của Nam, 4 dòng của Thủy, 4 dòng của Quang và 1 dòng của Đức. Mỗi dòng được đối chiếu với lượt, frame và ID trên snapshot đầu vào. Với E5, ID trước kiểm để trống và ID hộp thêm ghi trong ghi chú. [Audit vòng 2](audit_log_r2.csv)
 - **Đức** đã bổ sung audit K2 L1 tại `duc@f7d67ad`. Dòng 53 trong snapshot K1 là `s02f41 #3713`, chiếc Car duy nhất mất khi ghép K1 với K2 theo frame, lớp và tâm. Đã chuẩn hóa `luot=3`. Đức còn cần chuẩn hóa 7 dòng K1 L4 theo ID thật của bản T, xác nhận mã lỗi và frame. Mã `s04f40` nằm ngoài sáu frame L4.
-- **Quang** cần đối chiếu lại 11 dòng K1 L2 với bản T vòng 2 và dùng `luot=2`. Cả 11 ID hiện thuộc dữ liệu vòng trước. Quang cũng cần xác minh bằng LiDAR và ảnh cho 18 cờ đã ghi ở K2 L3, rồi ghi audit các lỗi có căn cứ và nêu nguồn lỗi nếu xác định được. Trong bản đã gửi, cả 18 dòng là cờ script trên bản K1, có `da_sua=khong`.
+- **Quang** đã cập nhật 11 ID K1 L2 theo bản T vòng 2 ở `0f34767`. Đã đối chiếu cả 11 ID với T/K1 và gộp 4 ca E2 có bằng chứng mặt đường, chuẩn hóa `luot=2` theo lịch. Còn 7 cờ K1 L2 và 18 cờ ứng viên K2 L3 cần đối chiếu riêng bằng ảnh và LiDAR để xác nhận lỗi và nguồn.
 - **Thủy** xác nhận nguồn của bốn ca đã ghi nếu truy được. QC5 đã đối chiếu ảnh và LiDAR ở `s01f50`, xác nhận `occluded=1` cho hộp `634` và giữ hộp `635` với phát hiện E8 ở bản đã khóa.
 
 ### QC5
 
-Nam điều phối QC5. Phân công theo người đứng ngoài chuỗi T/K1/K2 của từng lát ở vòng 2. Bản khóa v1 nằm ở commit local `904ce4e`. Theo xác nhận của Nam ngày 11/12/2026, Coach giao nhóm tự xác minh frame khó. Đã rà đủ 60 hộp, gồm 6 hộp tại `s01f50`, và quét đủ 5 frame. Kết quả L1, L3 và L4 có ghi chú để người được phân công kiểm chéo. Có 11 hộp cần phân xử và 2 frame có phát hiện E5 chính. [Mẫu 60 hộp](qc5.csv) · [Nhật ký quét frame](qc5-frames.csv) · [Phiếu quyết định](decision.md)
+Nam điều phối QC5. Phân công theo người đứng ngoài chuỗi T/K1/K2 của từng lát ở vòng 2. Bản khóa v1 nằm ở commit `904ce4e`. Theo xác nhận của Nam ngày 11/12/2026, Coach giao nhóm tự xác minh frame khó. Đã rà đủ 60 hộp, gồm 6 hộp tại `s01f50`, và quét đủ 5 frame. Mẫu có 4 lỗi chính (6,67%), còn 9 hộp cần phân xử và 2 frame có E5 chính. Đề xuất Rework cho bản đã khóa. Bản sửa thử được lưu local để kiểm lại. [Mẫu 60 hộp](qc5.csv) · [Nhật ký quét frame](qc5-frames.csv) · [Phiếu quyết định](decision.md)
+
+Đức ghi đã kiểm 15 hộp riêng ở `s01f03` trong commit `8269eb6`. Ba hộp `3435`, `3438` và `3440` trùng mẫu chung. Phiếu của Đức để trống kết luận đạt/sai nên phiếu chung giữ kết quả đã ghi theo bằng chứng. Đức cũng ghi một xe nghi thiếu hộp ở `s01f19` trên Cam05, tại dải 30–50 m. Cần đối chiếu vị trí và cụm điểm với các ứng viên đã ghi ở lượt quét chung trước khi tính thêm phát hiện.

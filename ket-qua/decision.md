@@ -1,10 +1,10 @@
 # Phiếu QC5 · Nhóm 4n
 
-**Trạng thái đề xuất · Hold.** Đã rà đủ 60 hộp và 5 frame. Còn 11 hộp có mục chờ phân xử và các vị trí nghi thiếu vật cần kiểm chéo. Lưu Nhật Nam điều phối và ký quyết định sau khi đối chiếu hai nhật ký.
+**Quyết định đề xuất cho bản khóa QC5 · Rework.** Đã rà đủ 60 hộp và 5 frame. Mẫu có ít nhất 4 lỗi chính trên 60 hộp (6,67%), vượt ngưỡng 5%. Lưu Nhật Nam điều phối và ký sau khi đối chiếu hai nhật ký.
 
 ## Bản dùng để chuẩn bị QC5
 
-Lô v1 gồm 275 cuboid trong bốn snapshot K2 vòng 2 trên đúng 24 frame. Bản khóa nằm ở commit `904ce4ef20a9475888c197c60e99d17ce901a345` trên nhánh `LuuNam` local. Dùng cùng bản v1 khi đối chiếu Gold. Bảng ghi commit bàn giao của từng tệp và SHA-256 sau khi chuẩn hóa xuống dòng LF.
+Lô v1 gồm 275 cuboid trong bốn snapshot K2 vòng 2 trên đúng 24 frame. Bản khóa nằm ở commit `904ce4ef20a9475888c197c60e99d17ce901a345`. Dùng cùng bản v1 khi đối chiếu Gold. Bảng ghi commit bàn giao của từng tệp và SHA-256 sau khi chuẩn hóa xuống dòng LF.
 
 | Tệp | Commit nguồn | SHA-256 (LF) |
 | --- | --- | --- |
@@ -40,11 +40,11 @@ Theo xác nhận của Nam ngày 11/12/2026, Coach giao nhóm tự xác minh fra
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | L1 | 15 | 9 | 5 | 0 | 1 | 2 |
 | L2 | 15 | 2 | 11 | 2 | 0 | 1 |
-| L3 | 15 | 7 | 7 | 0 | 1 | 3 |
-| L4 | 15 | 7 | 5 | 0 | 3 | 5 |
-| **Tổng** | **60** | **25** | **28** | **2** | **5** | **11** |
+| L3 | 15 | 7 | 6 | 1 | 1 | 2 |
+| L4 | 15 | 7 | 5 | 1 | 2 | 4 |
+| **Tổng** | **60** | **25** | **27** | **4** | **4** | **9** |
 
-Trong 11 hộp cần phân xử, 5 hộp đang chờ kết luận đạt/sai và 6 hộp đã thấy lỗi nhẹ nhưng còn một mục cần xác minh. Có 2 lỗi chính trong 60 hộp đã rà (3,33%) và chưa thấy lỗi nặng có đủ căn cứ. Tỷ lệ cuối dùng kết quả sau phân xử. Các phát hiện L1, L3 và L4 có bằng chứng bước đầu để người được phân công đối chiếu và xác nhận.
+Trong 9 hộp cần phân xử, 4 hộp đang chờ kết luận đạt/sai và 5 hộp đã thấy lỗi nhẹ nhưng còn một mục cần xác minh. Bốn lỗi chính gồm E2 ở `s05f16 #644`, `s01f19 #3465`, `s03f08 #676` và E4 ở `s05f16 #657`. Các phát hiện L1, L3 và L4 có bằng chứng để người được phân công đối chiếu.
 
 Đã rà đủ 5 frame. Hai frame có phát hiện E5 chính gồm `s01f19` (Car phía sau dải cây, khoảng 30,3 m) và `s03f32` (Pedestrian bên vỉa, khoảng 38,6 m). Tỷ lệ frame có E5 quan sát được là **2/5**. Các ca E5 được ghi riêng trong phiếu quét frame. [Mẫu hộp](qc5.csv) · [Phiếu quét frame](qc5-frames.csv)
 
@@ -54,6 +54,10 @@ Trong 11 hộp cần phân xử, 5 hộp đang chờ kết luận đạt/sai và
 - **Ca chờ phân xử** Hộp `649` ở `s05f16` có E8 đã xác minh. E2 còn chờ vì số đo nền của script rơi vào vùng dải cây, chưa thấy mặt đỡ dưới xe. Hộp `635` ở `s01f50` có mái xe rõ trên Cam03/Cam01 và 25 điểm LiDAR trong hộp. Ca này giữ hộp và ghi E8 vì thân dưới bị che.
 - **Quét frame** Đã quét `s01f50` và `s05f55` theo hai dải khoảng cách, chưa xác minh lỗi E5 ở cả hai frame (0/2). Ghi thêm E4 ngoài mẫu ở `s05f55`, hộp `660`, vì van chở hàng đang gán Car. Ca `660` nằm ngoài mẫu số 60 hộp.
 - **Tỷ lệ lỗi chính riêng L2** 2/15 hộp đã kiểm, khoảng 13,3%. [Kết quả từng hộp](qc5.csv) · [Kết quả quét frame](qc5-frames.csv)
+
+## Bản sửa sau QC5
+
+Bản sửa thử lưu tại máy nhóm, có 277 hộp. Đã chỉnh đáy ba hộp E2, đổi hai lớp gồm `#657` trong mẫu và `#660` ngoài mẫu, bổ sung một Car ở L3 và một Pedestrian ở L4. Sau khi đổi `#657` sang Truck, script gắn cờ chiều rộng. Đã đo lại và chỉnh rộng từ 3,313 m xuống 2,980 m, giữ đủ 853 điểm gốc. Tổng số cờ script trên bốn lát giảm từ 69 còn 65. Bản sửa dùng để kiểm lại trước khi nhóm chọn mốc nộp và đối chiếu Gold.
 
 ## Khi chốt quyết định
 

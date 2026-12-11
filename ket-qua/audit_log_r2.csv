@@ -1,7 +1,11 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
 2,L1,s02f15,3698,Car,Nam,Thuy,2,E2,chinh,co,,"Thủy xác nhận có xe thật và chỉnh đáy. Đáy hộp thay đổi từ -1,50 m xuống -1,86 m. Sau chỉnh script hết cả cờ E2 và E6. Chưa xác định nguồn lỗi.",co
 2,L1,s02f15,3706,Cyclist,Nam,Thuy,2,E3,chinh,co,,"Thủy chỉnh chiều dài từ 1,34 m xuống 1,27 m và quyết định giữ số đo này. Script vẫn báo E3. Chưa xác định nguồn lỗi.",co
-2,L1,s02f41,3713,Car,Nam,Duc,3,E6,chinh,co,,"Đức ghi xóa hộp thừa tại duc@f7d67ad. Dòng 53 của K1 là ID 3713. K2 đổi ID khi chuyển task và hộp này là Car duy nhất ở frame không còn cặp cùng tâm. Chưa xác định nguồn lỗi.",khong
+2,L1,s02f41,3713,Car,Nam,Duc,3,E6,chinh,co,,Đức ghi xóa hộp thừa tại duc@f7d67ad. Dòng 53 của K1 là ID 3713. K2 đổi ID khi chuyển task và hộp này là Car duy nhất ở frame không còn cặp cùng tâm. Chưa xác định nguồn lỗi.,khong
+2,L2,s01f49,618,Car,Duc,Quang,2,E2,chinh,khong,,"Quang ghi cờ tại 0f34767. Cam01 đối chiếu 135 điểm mặt đường cùng dải, z trung vị -1,814 m. Đáy T/K1 -1,159 m, cao khoảng 0,66 m. Xe phía trước che thân dưới.",co
+2,L2,s01f50,634,Car,Duc,Quang,2,E2,chinh,khong,,"Quang ghi cờ tại 0f34767. Mặt đường ở dải cạnh xe từ khoảng -1,86 đến -1,79 m, đáy T/K1 -1,39 m. Cam01/Cam03 xác nhận xe thật. K2 xử lý ở dòng riêng của Thủy.",co
+2,L2,s01f50,635,Car,Duc,Quang,2,E2,chinh,khong,,"Quang ghi cờ tại 0f34767. Điểm mặt đường ở hai bên làn khoảng -1,86 đến -1,93 m, đáy T/K1 -1,03 m. Cam01/Cam03 thấy mái xe. K2 xử lý ở dòng riêng của Thủy.",co
+2,L2,s05f16,644,Car,Duc,Quang,2,E2,chinh,khong,PL,"Quang ghi cờ tại 0f34767. Cam07/Cam08 thấy đáy hộp nằm trên lốp. Điểm nền sát bánh khoảng -1,71 m, đáy T/K1 -1,377 m, cao khoảng 0,33 m. Cùng đáy với pre-label #416.",co
 2,L2,s01f50,634,Car,Duc,Thuy,3,E2,chinh,co,,"Trong lượt K2, Thủy chỉnh đáy từ -1,39 m xuống -1,92 m. Bản lưu cũng thay đổi tâm, kích thước, hướng và bật occluded. Chưa ghi bằng chứng về vật che. Chạy lại script không còn cờ E2 và E6 cho hộp này. Chưa xác định nguồn lỗi.",co
 2,L2,s01f50,635,Car,Duc,Thuy,3,E2,chinh,co,,"Trong lượt K2, Thủy chỉnh đáy từ -1,03 m xuống -1,66 m. Script hết E2 và còn cờ E6. Hộp ở khoảng 36,4 m. Ảnh cam01 và cam03 chưa đủ căn cứ để xác nhận hộp ma, nên giữ hộp. Chưa xác định nguồn lỗi.",co
 2,L3,s01f03,,Car,Thuy,Nam,2,E5,chinh,co,T,"[R-4N-07] Cam05 thấy xe con trắng tách biệt, giữ 57 điểm r0. Khôi phục hộp vắng ở bản T. Tâm cách LiDAR 49,0 m. ID sau kiểm 3444.",khong
