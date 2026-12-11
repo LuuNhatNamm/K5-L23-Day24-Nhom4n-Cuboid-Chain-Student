@@ -1,0 +1,16 @@
+qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
+L3-01,L3,s01f03,3429,Car,8.8,,,,,,đã kiểm
+L3-02,L3,s01f03,3431,Car,15.2,,,,,,đã kiểm
+L3-03,L3,s01f03,3432,Car,32.0,,,,,,đã kiểm
+L3-04,L3,s01f03,3433,Car,8.0,,,,,,đã kiểm
+L3-05,L3,s01f03,3434,Car,13.1,,,,,,đã kiểm
+L3-06,L3,s01f03,3435,Car,19.8,,,,,,đã kiểm
+L3-07,L3,s01f03,3436,Car,15.6,,,,,,đã kiểm
+L3-08,L3,s01f03,3437,Car,15.3,,,,,,đã kiểm
+L3-09,L3,s01f03,3438,Car,20.4,,,,,,đã kiểm
+L3-10,L3,s01f03,3439,Car,19.2,,,,,,đã kiểm
+L3-11,L3,s01f03,3440,Truck,18.9,,,,,,đã kiểm
+L3-12,L3,s01f03,3441,Car,20.2,,,,,,đã kiểm
+L3-13,L3,s01f03,3442,Car,41.8,,,,,,đã kiểm
+L3-14,L3,s01f03,3444,Car,49.0,,,,,,đã kiểm
+L3-15,L3,s01f03,3445,Car,27.6,,,,,,đã kiểm
