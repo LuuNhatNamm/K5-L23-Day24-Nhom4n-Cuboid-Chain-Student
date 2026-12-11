@@ -1,4 +1,9 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s02f15,3698,Car,Nam,Thuy,2,E2,chinh,co,,"Thủy xác nhận có xe thật và chỉnh đáy. Đáy hộp thay đổi từ -1,50 m xuống -1,86 m. Sau chỉnh script hết cả cờ E2 và E6. Chưa xác định nguồn lỗi.",co
+2,L1,s02f15,3706,Cyclist,Nam,Thuy,2,E3,chinh,co,,"Thủy chỉnh chiều dài từ 1,34 m xuống 1,27 m và quyết định giữ số đo này. Script vẫn báo E3. Chưa xác định nguồn lỗi.",co
+2,L1,s02f41,3713,Car,Nam,Duc,3,E6,chinh,co,,"Đức ghi xóa hộp thừa tại duc@f7d67ad. Dòng 53 của K1 là ID 3713. K2 đổi ID khi chuyển task và hộp này là Car duy nhất ở frame không còn cặp cùng tâm. Chưa xác định nguồn lỗi.",khong
+2,L2,s01f50,634,Car,Duc,Thuy,3,E2,chinh,co,,"Trong lượt K2, Thủy chỉnh đáy từ -1,39 m xuống -1,92 m. Bản lưu cũng thay đổi tâm, kích thước, hướng và bật occluded. Chưa ghi bằng chứng về vật che. Chạy lại script không còn cờ E2 và E6 cho hộp này. Chưa xác định nguồn lỗi.",co
+2,L2,s01f50,635,Car,Duc,Thuy,3,E2,chinh,co,,"Trong lượt K2, Thủy chỉnh đáy từ -1,03 m xuống -1,66 m. Script hết E2 và còn cờ E6. Hộp ở khoảng 36,4 m. Ảnh cam01 và cam03 chưa đủ căn cứ để xác nhận hộp ma, nên giữ hộp. Chưa xác định nguồn lỗi.",co
 2,L3,s01f03,,Car,Thuy,Nam,2,E5,chinh,co,T,"[R-4N-07] Cam05 thấy xe con trắng tách biệt, giữ 57 điểm r0. Khôi phục hộp vắng ở bản T. Tâm cách LiDAR 49,0 m. ID sau kiểm 3444.",khong
 2,L3,s01f03,,Cyclist,Thuy,Nam,2,E5,nang,co,T,"[R-4N-07] Cam08 thấy người đang điều khiển xe hai bánh trước xe buýt, cụm có 85 điểm. Khôi phục hộp vắng ở bản T. Tâm cách LiDAR 22,7 m. ID sau kiểm 3448.",khong
 2,L3,s01f19,,Car,Thuy,Nam,2,E5,chinh,co,T,"[R-4N-07] Cam09 thấy xe sáng màu phía sau, 25 điểm ở lớp sâu tương ứng. Khôi phục hộp vắng ở bản T. Tâm cách LiDAR 41,2 m. ID sau kiểm 3465.",khong

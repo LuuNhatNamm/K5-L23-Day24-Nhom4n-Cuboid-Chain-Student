@@ -18,7 +18,7 @@ Dùng bí danh trong lịch và audit. `Duc` là Đức, `Thuy` là Thủy. T l�
 | Guideline và mã lỗi | Nam chốt v0/v1. Thủy rà ca khó, chuẩn bị đề xuất và bằng chứng. |
 | Gom audit, snapshot và viết báo cáo nhóm | Nam |
 | Công cụ CVAT, PointPillars và sprint script | Đức |
-| Nghiệm thu QC5 | Quang chia mẫu và điều phối quét frame. Nam tổng hợp bằng chứng và chốt quyết định lô. |
+| Nghiệm thu QC5 | Nam điều phối, chốt mẫu, tổng hợp bằng chứng và ký quyết định lô. Quang kiểm L1, Nam kiểm L2, Đức kiểm L3, Thủy kiểm L4. |
 
 | Thành viên | Việc đã có | Thay đổi đề xuất để chốt trước vòng 2 |
 | --- | --- | --- |

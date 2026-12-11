@@ -12,10 +12,10 @@
 
 | Thành viên | Trách nhiệm |
 | --- | --- |
-| Nam | Nhóm trưởng, chốt guideline v0/v1, tổng hợp audit và snapshot, viết báo cáo nhóm |
+| Nam | Nhóm trưởng, chốt guideline v0/v1, tổng hợp audit và snapshot, viết báo cáo nhóm, điều phối QC5 |
 | Đức | Công cụ CVAT, PointPillars và script QC |
 | Thủy | Rà ca khó, mã lỗi và chuẩn bị đề xuất quy tắc |
-| Quang | Điều phối mẫu QC5 và quét frame |
+| Quang | Rà nhãn, kiểm mẫu QC5 và quét frame L1 |
 
 ## Lịch vòng 1
 
@@ -63,3 +63,22 @@ Mỗi phần có đủ 4 snapshot, mỗi snapshot có đúng 6 frame theo lịch
 - Nam đã xuất bản T vòng 2 của L1 từ task 5, job 5 trên CVAT local. Snapshot có 68 hộp trên 6 frame. Kết quả kiểm và lý do của 15 cờ còn lại nằm trong `qc_gate_r2_L1_T.md`. Lượt kế tiếp của L1 là K1 của Thủy.
 - Nam đã kiểm K1 của L3 từ bản T của Thủy tại `e44f9bf`. Bản K1 xuất từ CVAT local task 6, job 6 có 77 hộp và 17 dòng audit. Lượt kế tiếp của L3 là K2 của Quang.
 - Nam đã kiểm K2 của L4 từ bản K1 của Đức tại `061c3ff`. Bản K2 xuất từ CVAT local task 7, job 7 có 66 hộp và 20 dòng audit. Cổng QC ghi lại khác biệt nguồn bàn giao vòng 1 và lý do giữ các cờ còn lại. [Cổng QC hai lượt của Nam](qc_gate_r2_Nam.md)
+
+### Hồ sơ bàn giao và audit vòng 2
+
+| Phần | Hộp T | Hộp K1 | Hộp K2 | Dòng audit đã gộp K1 / K2 |
+| --- | ---: | ---: | ---: | ---: |
+| L1 | 68 | 68 | 67 | 2 / 1 |
+| L2 | 65 | 65 | 65 | chờ Quang / 2 |
+| L3 | 70 | 77 | 77 | 17 / chờ xác minh |
+| L4 | 65 | 63 | 66 | chờ Đức / 20 |
+
+- Đã gom đủ 12 snapshot từ `LuuNam@5355fc9`, `duc@a306e1f`, `thuy@d58298a` và `quang@6cc8d6c`. Mỗi snapshot phủ đúng 6 frame của lịch và mỗi cặp frame–ID là duy nhất. Tổng bản K2 có 275 cuboid trên 24 frame. [Bộ snapshot](snapshots/) · [Lịch vòng 2](schedule_r2.csv)
+- Audit chung có 42 dòng có căn cứ từ vòng 2, gồm 37 dòng của Nam, 4 dòng của Thủy và 1 dòng của Đức. Mỗi dòng được đối chiếu với lượt, frame và ID trên snapshot đầu vào. Với E5, ID trước kiểm để trống và ID hộp thêm ghi trong ghi chú. [Audit vòng 2](audit_log_r2.csv)
+- **Đức** đã bổ sung audit K2 L1 tại `duc@f7d67ad`. Dòng 53 trong snapshot K1 là `s02f41 #3713`, chiếc Car duy nhất mất khi ghép K1 với K2 theo frame, lớp và tâm. Đã chuẩn hóa `luot=3`. Đức còn cần chuẩn hóa 7 dòng K1 L4 theo ID thật của bản T, xác nhận mã lỗi và frame. Mã `s04f40` nằm ngoài sáu frame L4.
+- **Quang** cần đối chiếu lại 11 dòng K1 L2 với bản T vòng 2 và dùng `luot=2`. Cả 11 ID hiện thuộc dữ liệu vòng trước. Quang cũng cần xác minh bằng LiDAR và ảnh cho 18 cờ đã ghi ở K2 L3, rồi ghi audit các lỗi có căn cứ và nêu nguồn lỗi nếu xác định được. Trong bản đã gửi, cả 18 dòng là cờ script trên bản K1, có `da_sua=khong`.
+- **Thủy** xác nhận nguồn của bốn ca đã ghi nếu truy được. QC5 đã đối chiếu ảnh và LiDAR ở `s01f50`, xác nhận `occluded=1` cho hộp `634` và giữ hộp `635` với phát hiện E8 ở bản đã khóa.
+
+### QC5
+
+Nam điều phối QC5. Phân công theo người đứng ngoài chuỗi T/K1/K2 của từng lát ở vòng 2. Bản khóa v1 nằm ở commit local `904ce4e`. Theo xác nhận của Nam ngày 11/12/2026, Coach giao nhóm tự xác minh frame khó. Đã rà đủ 60 hộp, gồm 6 hộp tại `s01f50`, và quét đủ 5 frame. Kết quả L1, L3 và L4 có ghi chú để người được phân công kiểm chéo. Có 11 hộp cần phân xử và 2 frame có phát hiện E5 chính. [Mẫu 60 hộp](qc5.csv) · [Nhật ký quét frame](qc5-frames.csv) · [Phiếu quyết định](decision.md)
