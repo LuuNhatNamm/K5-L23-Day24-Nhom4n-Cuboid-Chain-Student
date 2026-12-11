@@ -6,3 +6,4 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,4,s04f40,24,Car,Quang,Duc,2,E1,chính, đã sửa,r2_l4_T, ngược Chiều
 2,4,s05f19,66,Car,Quang,Duc,2,E5,chính, đã thêm,r2_l4_T,thiếu box
 2,4,s02f39,7,Car,Quang,Duc,2,E6,chính, đã xóa,r2_l4_T,thừa box
+2,1,s02f41,53,Car,Nam,Duc,E6,Chính, đã xóa, r2_l1_K1, thửa box
