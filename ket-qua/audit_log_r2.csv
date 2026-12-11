@@ -1,15 +1,15 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
-2,L2,s01f30,3596,Car,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
-2,L2,s01f30,3603,Truck,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
-2,L2,s01f49,3618,Car,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
-2,L2,s01f50,3634,Car,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
-2,L2,s01f50,3635,Car,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
-2,L2,s02f59,3642,Car,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
-2,L2,s05f16,3644,Car,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
-2,L2,s05f16,3649,Car,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
-2,L2,s05f16,3653,Car,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
-2,L2,s05f16,3656,Car,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
-2,L2,s05f16,3658,Truck,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
+2,L2,s01f30,596,Car,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
+2,L2,s01f30,603,Truck,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
+2,L2,s01f49,618,Car,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
+2,L2,s01f50,634,Car,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
+2,L2,s01f50,635,Car,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
+2,L2,s02f59,642,Car,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
+2,L2,s05f16,644,Car,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
+2,L2,s05f16,649,Car,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
+2,L2,s05f16,653,Car,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
+2,L2,s05f16,656,Car,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
+2,L2,s05f16,658,Truck,Đức,Quang,3,E2,chinh,khong,T,"Cờ R_DAY đối chiếu LiDAR trong Data-VF: đáy hộp lệch ground quá 0,30 m.",co
 2,L3,s01f03,3432,Car,Thuy,Quang,3,E6,chinh,khong,K1,"Cờ R_CAR từ checks.py/Data-VF; ứng viên E6, ",co
 2,L3,s01f03,3441,Car,Thuy,Quang,3,E2,chinh,khong,K1,"Cờ R_DAY từ checks.py/Data-VF; ứng viên E2, ",co
 2,L3,s01f03,3441,Car,Thuy,Quang,3,E6,chinh,khong,K1,"Cờ R_CAR từ checks.py/Data-VF; ứng viên E6, ",co

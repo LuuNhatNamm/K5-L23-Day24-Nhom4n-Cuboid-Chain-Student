@@ -1,0 +1,19 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L3,s01f03,3432,Car,Thuy,Quang,3,E6,chinh,khong,K1,"Cờ R_CAR từ checks.py/Data-VF; ứng viên E6, ",co
+2,L3,s01f03,3441,Car,Thuy,Quang,3,E2,chinh,khong,K1,"Cờ R_DAY từ checks.py/Data-VF; ứng viên E2, ",co
+2,L3,s01f03,3441,Car,Thuy,Quang,3,E6,chinh,khong,K1,"Cờ R_CAR từ checks.py/Data-VF; ứng viên E6, ",co
+2,L3,s01f19,3461,Car,Thuy,Quang,3,E2,chinh,khong,K1,"Cờ R_DAY từ checks.py/Data-VF; ứng viên E2, ",co
+2,L3,s01f19,3465,Car,Thuy,Quang,3,E2,chinh,khong,K1,"Cờ R_DAY từ checks.py/Data-VF; ứng viên E2, ",co
+2,L3,s01f19,3466,Pedestrian,Thuy,Quang,3,E2,chinh,khong,K1,"Cờ R_DAY từ checks.py/Data-VF; ứng viên E2, ",co
+2,L3,s02f37,3516,Car,Thuy,Quang,3,E6,chinh,khong,K1,"Cờ R_CAR từ checks.py/Data-VF; ứng viên E6, ",co
+2,L3,s02f37,3520,Car,Thuy,Quang,3,E2,chinh,khong,K1,"Cờ R_DAY từ checks.py/Data-VF; ứng viên E2, ",co
+2,L3,s02f37,3530,Pedestrian,Thuy,Quang,3,E2,chinh,khong,K1,"Cờ R_DAY từ checks.py/Data-VF; ứng viên E2, ",co
+2,L3,s02f37,3531,Car,Thuy,Quang,3,E2,chinh,khong,K1,"Cờ R_DAY từ checks.py/Data-VF; ứng viên E2, ",co
+2,L3,s02f37,3531,Car,Thuy,Quang,3,E6,chinh,khong,K1,"Cờ R_CAR từ checks.py/Data-VF; ứng viên E6, ",co
+2,L3,s03f16,3546,Car,Thuy,Quang,3,E2,chinh,khong,K1,"Cờ R_DAY từ checks.py/Data-VF; ứng viên E2, ",co
+2,L3,s03f16,3546,Car,Thuy,Quang,3,E6,chinh,khong,K1,"Cờ R_CAR từ checks.py/Data-VF; ứng viên E6, ",co
+2,L3,s03f16,3551,Car,Thuy,Quang,3,E2,chinh,khong,K1,"Cờ R_DAY từ checks.py/Data-VF; ứng viên E2, ",co
+2,L3,s03f16,3555,Car,Thuy,Quang,3,E2,chinh,khong,K1,"Cờ R_DAY từ checks.py/Data-VF; ứng viên E2, ",co
+2,L3,s03f16,3564,Car,Thuy,Quang,3,E2,chinh,khong,K1,"Cờ R_DAY từ checks.py/Data-VF; ứng viên E2, ",co
+2,L3,s03f16,3564,Car,Thuy,Quang,3,E6,chinh,khong,K1,"Cờ R_CAR từ checks.py/Data-VF; ứng viên E6, ",co
+2,L3,s03f16,3565,Pedestrian,Thuy,Quang,3,E3,chinh,khong,K1,"Cờ R_SIZE từ checks.py/Data-VF; ứng viên E3, ",co
