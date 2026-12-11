@@ -61,3 +61,5 @@ Mỗi phần có đủ 4 snapshot, mỗi snapshot có đúng 6 frame theo lịch
 - Theo xác nhận của Nam ngày 11/12/2026, Coach đã duyệt ĐX-01, ĐX-02, ĐX-03 và ĐX-04. Nhóm áp dụng các thay đổi trong `guideline_v1.md` và ghi trạng thái trong `cr_form.csv`.
 - `schedule_r2.csv` giữ nguyên tác giả, 24 frame và thứ tự của vòng 1. Hai vai K1/K2 được đổi chỗ. Snapshot mở đầu của mỗi lượt T là bản K2 vòng 1 của phần tương ứng.
 - Nam đã xuất bản T vòng 2 của L1 từ task 5, job 5 trên CVAT local. Snapshot có 68 hộp trên 6 frame. Kết quả kiểm và lý do của 15 cờ còn lại nằm trong `qc_gate_r2_L1_T.md`. Lượt kế tiếp của L1 là K1 của Thủy.
+- Nam đã kiểm K1 của L3 từ bản T của Thủy tại `e44f9bf`. Bản K1 xuất từ CVAT local task 6, job 6 có 77 hộp và 17 dòng audit. Lượt kế tiếp của L3 là K2 của Quang.
+- Nam đã kiểm K2 của L4 từ bản K1 của Đức tại `061c3ff`. Bản K2 xuất từ CVAT local task 7, job 7 có 66 hộp và 20 dòng audit. Cổng QC ghi lại khác biệt nguồn bàn giao vòng 1 và lý do giữ các cờ còn lại. [Cổng QC hai lượt của Nam](qc_gate_r2_Nam.md)

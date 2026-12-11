@@ -1,1 +1,38 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L3,s01f03,,Car,Thuy,Nam,2,E5,chinh,co,T,"[R-4N-07] Cam05 thấy xe con trắng tách biệt, giữ 57 điểm r0. Khôi phục hộp vắng ở bản T. Tâm cách LiDAR 49,0 m. ID sau kiểm 3444.",khong
+2,L3,s01f03,,Cyclist,Thuy,Nam,2,E5,nang,co,T,"[R-4N-07] Cam08 thấy người đang điều khiển xe hai bánh trước xe buýt, cụm có 85 điểm. Khôi phục hộp vắng ở bản T. Tâm cách LiDAR 22,7 m. ID sau kiểm 3448.",khong
+2,L3,s01f19,,Car,Thuy,Nam,2,E5,chinh,co,T,"[R-4N-07] Cam09 thấy xe sáng màu phía sau, 25 điểm ở lớp sâu tương ứng. Khôi phục hộp vắng ở bản T. Tâm cách LiDAR 41,2 m. ID sau kiểm 3465.",khong
+2,L3,s01f19,,Car,Thuy,Nam,2,E5,chinh,co,T,"[R-4N-07] Cam09 thấy xe ở làn sau, cụm có 62 điểm. Khôi phục hộp vắng ở bản T. Tâm cách LiDAR 49,3 m. ID sau kiểm 3464.",khong
+2,L3,s01f28,,Car,Thuy,Nam,2,E5,chinh,co,T,"[R-4N-07] Cam09 thấy Car ở làn bên cạnh, 48 điểm tách độ sâu với 3494. Khôi phục hộp vắng ở bản T. Tâm cách LiDAR 44,1 m. ID sau kiểm 3495.",khong
+2,L3,s01f28,,Car,Thuy,Nam,2,E5,chinh,co,T,"[R-4N-07] Cam09 thấy Car ở làn riêng, có 73 điểm, tâm tách hộp 3495 khoảng 6,0 m. Khôi phục hộp vắng ở bản T. Tâm cách LiDAR 38,9 m. ID sau kiểm 3494.",khong
+2,L3,s01f28,,Car,Thuy,Nam,2,E5,chinh,co,T,"[R-4N-07] Cam09 thấy sedan cắt ngang, cụm LiDAR 202 điểm. Khôi phục hộp vắng ở bản T. Tâm cách LiDAR 33,7 m. ID sau kiểm 3493.",khong
+2,L3,s01f28,3498,Truck,Thuy,Nam,2,E3,chinh,co,T,"[R-4N-06] Cam05 và Cam06 cho thấy xe Truck thùng trắng. Hạ rộng 2,63 m xuống 2,08 m theo mép LiDAR, giữ 2.251/2.280 điểm.",khong
+2,L3,s02f37,,Cyclist,Thuy,Nam,2,E5,nang,co,T,"[R-4N-07] Cam01 và Cam07 thấy người chạy xe máy trắng sát lề, có 427 điểm. Khôi phục hộp vắng ở bản T. Tâm cách LiDAR 8,2 m. ID sau kiểm 3597.",khong
+2,L3,s02f37,,Pedestrian,Thuy,Nam,2,E5,nang,co,T,"[R-4N-07] Cam07 và Cam08 thấy hai người. Cụm người thứ hai có 169 điểm, tách khỏi 3530. Khôi phục hộp vắng ở bản T. Tâm cách LiDAR 9,5 m. ID sau kiểm 3596.",khong
+2,L3,s02f37,3521,Car,Thuy,Nam,2,E6,chinh,co,T,[R-4N-02] Cam01 và Cam07 chiếu hộp vào bồn cỏ cạnh tượng. Top không thấy cụm xe. Có 22 điểm trong hộp. Xóa hộp được đưa trở lại ở T.,co
+2,L3,s02f37,3522,Car,Thuy,Nam,2,E6,chinh,co,T,[R-4N-02] Cam08 và Cam09 thấy xe đạp dựng trên vỉa hè. Cụm LiDAR phủ cả thân cây và nền. Có 388 điểm trong hộp. Xóa hộp được đưa trở lại ở T.,khong
+2,L3,s02f37,3526,Car,Thuy,Nam,2,E6,chinh,co,T,"[R-4N-02] Tâm cách gốc 0,40 m, điểm thuộc vùng xe gắn cảm biến. Cam01 cho thấy nắp ca-pô và mặt đường. Có 628 điểm trong hộp. Xóa hộp được đưa trở lại ở T.",co
+2,L3,s02f37,3528,Car,Thuy,Nam,2,E6,chinh,co,T,"[R-4N-02] Cam08 và Cam09 chiếu hộp vào xe đạp dựng, vỉa hè và cây. Top không có cụm ô tô riêng. Có 367 điểm trong hộp. Xóa hộp được đưa trở lại ở T.",khong
+2,L3,s03f16,,Car,Thuy,Nam,2,E5,nang,co,T,"[R-4N-07] Cam01 thấy xe SUV đỏ. Hộp có 1.395 điểm LiDAR theo audit K1 vòng 1. Khôi phục hộp vắng ở bản T. Tâm cách LiDAR 8,2 m. ID sau kiểm 3559.",khong
+2,L3,s03f16,3550,Truck,Thuy,Nam,2,E3,chinh,co,T,"[R-4N-06] Cam05 và Cam06 thấy bản T cắt mái cabin và phần bánh. Khôi phục kích thước 5,23 × 1,74 × 1,99 m từ bản đã kiểm, thay cho 5,08 × 1,80 × 1,41 m.",khong
+2,L3,s04f33,,Car,Thuy,Nam,2,E5,chinh,co,T,"[R-4N-07] Cam09 thấy xe trắng ở làn sát dải phân cách, cụm có 55 điểm. Khôi phục hộp vắng ở bản T. Tâm cách LiDAR 46,3 m. ID sau kiểm 3573.",khong
+2,L4,s02f39,,Car,Quang,Nam,3,E5,chinh,co,T,"[R-4N-07] Cam09 thấy xe van trắng. Cụm LiDAR ban đầu đo ở 32–35 m và tách xe gần nhất trong K1 vòng 2 hơn 11 m. Tâm cách LiDAR 34,6 m. ID sau kiểm 727.",khong
+2,L4,s03f08,,Car,Quang,Nam,3,E5,nang,co,T,"[R-4N-07] Cam09 thấy xe gầm cao sáng màu ở lớp sâu sau xe đỏ, từng được Đức bổ sung trong K2 vòng 1. Tâm tách hộp gần nhất của K1 vòng 2 khoảng 9 m. Tâm cách LiDAR 25,7 m. ID sau kiểm 728.",khong
+2,L4,s03f08,671,Bus,Quang,Nam,3,E4,chinh,co,T,"[R-4N-05] Cam05 và Cam09 thấy xe con dài 4,32 m, đổi Bus thành Car.",khong
+2,L4,s03f08,673,Bus,Quang,Nam,3,E2,chinh,co,T,"[R-4N-04] Đáy −1,28 m trong K1 cao hơn nền sát xe khoảng 0,47 m. Hạ về −1,79 m và giữ mép trên.",co
+2,L4,s03f08,673,Bus,Quang,Nam,3,E4,chinh,co,T,"[R-4N-05] Cam01 và Cam03 thấy van chở hàng có biển dịch vụ vận chuyển, đổi Bus thành Truck.",khong
+2,L4,s03f08,676,Car,Quang,Nam,3,E8,nhe,co,T,[R-4N-01] Cam01 và cam03 thấy xe xa bị xe đen phía trước che phần dưới. Bật occluded. Tái xác nhận theo vị trí và khôi phục thuộc tính khi chuyển task.,khong
+2,L4,s04f10,695,Car,Quang,Nam,3,E8,nhe,co,T,[R-4N-01] Cam05 và cam09 thấy phần dưới xe bị hàng rào phân làn che. Bật occluded. Tái xác nhận theo vị trí và khôi phục thuộc tính khi chuyển task.,khong
+2,L4,s05f14,702,Car,Quang,Nam,3,E8,nhe,co,T,[R-4N-01] Cam01 và cam03 thấy xe trắng phía xa bị xe xám gần che phần dưới. Bật occluded. Tái xác nhận theo vị trí và khôi phục thuộc tính khi chuyển task.,khong
+2,L4,s05f14,704,Car,Quang,Nam,3,E8,nhe,co,T,"[R-4N-01] Cam09 thấy rõ phần mui, hàng cây ở dải phân cách che nửa dưới thân xe. Bật occluded. Tái xác nhận theo vị trí và khôi phục thuộc tính khi chuyển task.",khong
+2,L4,s05f14,706,Car,Quang,Nam,3,E2,chinh,co,T,"[R-4N-04] Cam09 thấy bánh van trắng chạm mặt đường. Điểm nền sát xe ở khoảng −1,70 m. Căn đáy từ −1,31 m xuống −1,69 m.",co
+2,L4,s05f14,708,Car,Quang,Nam,3,E8,nhe,co,T,[R-4N-01] Cam01 và cam06 thấy cây ở dải phân cách che nửa dưới xe trắng. Bật occluded. Tái xác nhận theo vị trí và khôi phục thuộc tính khi chuyển task.,khong
+2,L4,s05f14,709,Car,Quang,Nam,3,E8,nhe,co,T,"[R-4N-01] Cam06 thấy mui xe phía sau hàng cây, phần thấp của thân xe bị che. Bật occluded. Tái xác nhận theo vị trí và khôi phục thuộc tính khi chuyển task.",khong
+2,L4,s05f14,711,Car,Quang,Nam,3,E8,nhe,co,T,[R-4N-01] Cam01 và cam03 thấy thân cây và hàng cây che phần giữa và dưới của chiếc van. Bật occluded. Tái xác nhận theo vị trí và khôi phục thuộc tính khi chuyển task.,khong
+2,L4,s05f14,715,Car,Quang,Nam,3,E2,chinh,co,T,"[R-4N-04] Đáy K1 ở −0,79 m, nền gần −1,66 m. Hạ đáy về −1,65 m theo nền sát đầu cabin.",co
+2,L4,s05f14,715,Car,Quang,Nam,3,E3,chinh,co,T,"[R-4N-06] Mái cabin trong LiDAR ở khoảng 1,12 m. Tăng rộng 1,87 → 2,40 m và cao 1,48 → 2,90 m. Chiều dài vẫn cần kiểm tiếp nếu thấy rõ thùng.",khong
+2,L4,s05f14,715,Car,Quang,Nam,3,E4,chinh,co,T,[R-4N-05] Cam09 thấy đầu cabin xe tải. Đổi Car thành Truck.,khong
+2,L4,s05f19,,Car,Quang,Nam,3,E5,chinh,co,T,"[R-4N-07] Cam01 và Cam07 thấy xe trắng, bị dải cây và thân cột che phía dưới. Hộp khớp cụm 113 điểm đã xác nhận ở vòng 1, bật occluded. Tâm cách LiDAR 32,9 m. ID sau kiểm 729.",khong
+2,L4,s05f19,717,Car,Quang,Nam,3,E8,nhe,co,T,[R-4N-01] Cam09 thấy thân cây và hàng cây che một phần xe trắng. Bật occluded. Tái xác nhận theo vị trí và khôi phục thuộc tính khi chuyển task.,khong
+2,L4,s05f19,721,Car,Quang,Nam,3,E8,nhe,co,T,[R-4N-01] Cam08 và cam09 thấy dải cây che rõ nửa dưới xe trắng. Bật occluded. Tái xác nhận theo vị trí và khôi phục thuộc tính khi chuyển task.,khong
+2,L4,s05f19,726,Car,Quang,Nam,3,E8,nhe,co,K1,"[R-4N-01] Cam06 thấy phần mui xe sau hàng cây. LiDAR cho cụm xe phía sau dải cây, bật occluded cho hộp K1 đã thêm.",khong
